@@ -291,8 +291,10 @@ All users share your SAP API key and its sandbox rate limits.
 Run in LM Studio with **qwen3-4b**. The sandbox is shared demo data, so your
 numbers may differ.
 
-A small model picks tools well but can get the summary wrong. **Check totals
-against the tool output.**
+These runs used a small 4B model on a local machine, which is why replies are
+slow. In these samples it picked suitable tools but got parts of two summaries
+wrong, most likely because of its size. A larger model should do better, but
+**check totals against the tool output.**
 
 ### 1. Availability compared with stock
 

@@ -6,7 +6,9 @@ from datetime import date
 import httpx
 import pytest
 
-from sap_inventory import inventory, planning, purchasing, sales, sap
+from pydantic import TypeAdapter, ValidationError
+
+from sap_inventory import inventory, params, planning, purchasing, sales, sap
 from test_sap import make, reply, run, sample
 
 SPECS = [
@@ -186,3 +188,11 @@ def test_shortages_only_positive_quantities():
     data, seen = recorder()
     run(planning.shortages(data, "1010", 5))
     assert "MaterialShortageQuantity gt 0M" in seen[0].url.params["$filter"]
+
+
+def test_blank_material_and_plant_are_rejected():
+    for kind in (params.MaterialNumber, params.PlantCode):
+        adapter = TypeAdapter(kind)
+        assert adapter.validate_python(" 1010 ") == "1010"
+        with pytest.raises(ValidationError):
+            adapter.validate_python("   ")
