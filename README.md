@@ -1,7 +1,8 @@
 # SAP Inventory MCP Server (Sandbox Demo)
 
 > [!IMPORTANT]
-> **This is a demo for SAP sandbox data only. It is not for production use.**
+> **Demo server: it reads SAP sandbox data only.** You can connect it to a
+> deployed application for demos, but it is not ready for production SAP data.
 > It was built against the [SAP Business Accelerator Hub](https://api.sap.com)
 > sandbox (S/4HANA Cloud APIs). It has not been tested against a real SAP system.
 
@@ -10,15 +11,16 @@ Ask questions about SAP inventory, sales and purchasing in plain language. This
 AI client 22 **read-only** tools over SAP OData APIs.
 
 **Contents:** [Architecture](#architecture) · [Stack](#stack) ·
-[Tools](#tools) · [Setup](#setup-step-by-step) ·
-[Connect a client](#connect-your-mcp-client) · [Hosting](#hosting-for-other-people) ·
+[Tools](#tools) · [Deploy](#deploy-for-your-application) ·
+[Try it locally](#try-it-locally-optional) ·
+[Business questions](#sample-business-questions) ·
 [Sample tests](#sample-tests-on-a-local-llm) · [Limits](#limits)
 
 ## Architecture
 
 ```mermaid
 flowchart LR
-    U([User]) --> C["MCP client + LLM<br/>(LM Studio, Claude Code, ...)"]
+    U([User]) --> C["Your AI application<br/>(MCP client + LLM)"]
     C -- "Streamable HTTP /mcp<br/>Bearer token per client" --> S
     subgraph S["SAP Inventory MCP server"]
         direction TB
@@ -71,7 +73,7 @@ Dockerfile
 | Models and validation | Pydantic |
 | Configuration | `python-dotenv` |
 | Tests | pytest |
-| Packaging | Docker (optional) |
+| Packaging | Docker |
 
 ## Tools
 
@@ -124,9 +126,113 @@ Dockerfile
 | `list_production_orders` | production and planned orders | Production Order, Planned Order |
 | `list_reservations` | stock reserved for consumption | Reservation Document |
 
-## Setup, step by step
+## Deploy for your application
 
-The commands are for Windows PowerShell. Run them from the project folder.
+Use this to connect the server to an AI application that is already deployed.
+You host it, with your own SAP API key and your own tokens.
+
+**Before you start, check your AI product.** It must support a remote MCP server
+over **Streamable HTTP** with a custom `Authorization: Bearer` header. This
+server has no OAuth login, so a product that only supports OAuth cannot connect.
+
+### 1. Get the code and build the image
+
+```sh
+git clone https://github.com/SajjadHussain-FDE/SAP_sandbox_mcp.git
+cd SAP_sandbox_mcp
+docker build -t sap-inventory-mcp .
+```
+
+### 2. Get an SAP key and create a token
+
+- **SAP sandbox API key:** sign in at [api.sap.com](https://api.sap.com), open
+  any S/4HANA Cloud API page and choose **Show API Key**.
+- **Token for your application:**
+
+  ```sh
+  docker run --rm sap-inventory-mcp python -c "import secrets; print(secrets.token_urlsafe(32))"
+  ```
+
+### 3. Set these on your hosting platform
+
+Enter them as environment variables or secrets. The image does not contain `.env`.
+
+```ini
+SAP_BASE_URL=https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap
+SAP_AUTH_MODE=apikey
+SAP_API_KEY=<your SAP API key>
+MCP_TOKENS=my-app:<token from step 2>
+MCP_PUBLIC_URL=https://mcp.example.com/mcp
+MCP_ALLOWED_HOSTS=mcp.example.com
+```
+
+Replace `mcp.example.com` with your own hostname. To revoke a token, remove its
+entry and restart.
+
+### 4. Run the container
+
+Any platform that runs a Docker image will do. It needs:
+
+| Requirement | Detail |
+|---|---|
+| Port | the container listens on `8000` |
+| HTTPS | at the platform or a reverse proxy; never send tokens over plain HTTP |
+| `Host` header | passed through unchanged (nginx: `proxy_set_header Host $host;`) |
+| Outbound access | HTTPS to `sandbox.api.sap.com` |
+| Health check | TCP on the port; an HTTP check without a token gets an error |
+| Instances | one, because MCP sessions are kept in memory |
+
+On your own Linux server with a reverse proxy on the same machine, put the
+settings from step 3 in a `.env` file (no quotes) and run:
+
+```sh
+docker run -d --restart unless-stopped --env-file .env -p 127.0.0.1:8000:8000 sap-inventory-mcp
+```
+
+Do not set `MCP_HOST`; the image sets it. If the proxy is on another machine,
+remove `127.0.0.1:` and let only the proxy reach the port.
+
+### 5. Check the deployment
+
+First check that the server is up:
+
+```sh
+curl -i -X POST https://mcp.example.com/mcp
+```
+
+`401` is correct: the server is up and wants a token. This does not check the
+hostname setting, so send a second request with your token:
+
+```sh
+curl -i -X POST https://mcp.example.com/mcp -H "Authorization: Bearer <token>" -H "Content-Type: application/json" -d "{}"
+```
+
+| Answer | Meaning |
+|---|---|
+| `400` | correct: token and hostname accepted (`{}` is not a real MCP message) |
+| `401` | the token is wrong |
+| `421` | the `Host` header does not match `MCP_ALLOWED_HOSTS` |
+
+In Windows PowerShell, use `curl.exe` and write the body as `-d '{}'`.
+
+### 6. Connect your AI product
+
+Add a remote MCP server with these two values:
+
+- **URL:** `https://mcp.example.com/mcp`
+- **Header:** `Authorization: Bearer <token>` (the token only, not the name)
+
+A cloud-hosted product must be able to reach the URL from its vendor's servers,
+so `localhost` and private addresses will not work. Keep the token in the
+product's server-side settings, never in browser code.
+
+Then ask: *How much TG11 do we have on hand in plant 1010?* The product should
+call `get_stock`.
+
+## Try it locally (optional)
+
+To run it on your own computer, for example with a local LLM. The commands are
+for Windows PowerShell, from the project folder.
 
 ### Step 1: Install the prerequisites
 
@@ -215,14 +321,14 @@ curl.exe -i -X POST http://127.0.0.1:8000/mcp
 `401 Unauthorized` is the correct answer: the server is up and refuses requests
 without a token.
 
-## Connect your MCP client
+### Connect a local client
 
 Every client needs the same two things:
 
 - **URL:** `http://127.0.0.1:8000/mcp`
 - **Header:** `Authorization: Bearer <your token>` (the token only, not the name)
 
-### LM Studio (local LLM)
+#### LM Studio (local LLM)
 
 1. Load a model that supports tool calling, with a context length of at least
    16,000 (32,000 is better). The tool definitions alone take about 4,700 tokens.
@@ -242,7 +348,7 @@ Every client needs the same two things:
 
 4. Enable `sap-inventory` for your chat.
 
-### Claude Code
+#### Claude Code
 
 ```powershell
 claude mcp add --transport http sap-inventory http://127.0.0.1:8000/mcp --header "Authorization: Bearer <your token>"
@@ -250,13 +356,13 @@ claude mcp add --transport http sap-inventory http://127.0.0.1:8000/mcp --header
 
 Then type `/mcp` inside Claude Code to check the connection.
 
-### Other clients
+#### Other clients
 
 Choose "Streamable HTTP" or "remote HTTP" server and enter the URL and header
 above. The configuration keys differ between clients, so check your client's
 documentation.
 
-### Ask your first question
+#### Ask your first question
 
 > How much TG11 do we have on hand in plant 1010?
 
@@ -277,30 +383,6 @@ and some need it to combine two.
 
 The sandbox is shared demo data, so answers change over time and some dates look
 unusual. A small model may call only one of the two tools; ask a follow-up if so.
-
-## Hosting for other people
-
-By default the server is reachable only from your own computer. To share the demo:
-
-1. Run it on a host your users can reach (a VM or a container service).
-2. Put a reverse proxy with **HTTPS** in front of it. Never send tokens over
-   plain HTTP across a network. The proxy must pass the original `Host` header
-   (nginx: `proxy_set_header Host $host;`).
-
-   If the proxy runs on another machine, set `MCP_HOST=0.0.0.0` (Python) or
-   remove `127.0.0.1:` from `-p` (Docker), and let only the proxy reach the port.
-3. Set the public address in `.env`:
-
-   ```ini
-   MCP_PUBLIC_URL=https://mcp.example.com/mcp
-   MCP_ALLOWED_HOSTS=mcp.example.com
-   ```
-
-4. Give each user their own name and token in `MCP_TOKENS`, then restart. To
-   revoke someone, remove their entry and restart.
-5. Give users the public URL and their token. They do **not** need the SAP key.
-
-All users share your SAP API key and its sandbox rate limits.
 
 ## Sample tests on a local LLM
 
