@@ -1,0 +1,611 @@
+{
+  "d": {
+    "results": [
+      {
+        "__metadata": {
+          "id": "https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_PRODUCTION_ORDER_2_SRV/A_ProductionOrder_2('1000021')",
+          "uri": "https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_PRODUCTION_ORDER_2_SRV/A_ProductionOrder_2('1000021')",
+          "type": "API_PRODUCTION_ORDER_2_SRV.A_ProductionOrder_2Type",
+          "etag": "W/\"'20160923111935'\""
+        },
+        "ManufacturingOrder": "1000021",
+        "ManufacturingOrderCategory": "10",
+        "ManufacturingOrderType": "YBM1",
+        "OrderLongText": "",
+        "ManufacturingOrderImportance": "",
+        "OrderIsCreated": "",
+        "OrderIsReleased": "",
+        "OrderIsPrinted": "",
+        "OrderIsConfirmed": "",
+        "OrderIsPartiallyConfirmed": "",
+        "OrderIsDelivered": "",
+        "OrderIsDeleted": "",
+        "OrderIsPreCosted": "X",
+        "SettlementRuleIsCreated": "X",
+        "OrderIsPartiallyReleased": "",
+        "OrderIsLocked": "",
+        "OrderIsTechnicallyCompleted": "X",
+        "OrderIsClosed": "",
+        "OrderIsPartiallyDelivered": "",
+        "OrderIsMarkedForDeletion": "",
+        "SettlementRuleIsCrtedManually": "",
+        "OrderIsScheduled": "",
+        "OrderHasGeneratedOperations": "",
+        "OrderIsToBeHandledInBatches": "X",
+        "MaterialAvailyIsNotChecked": "",
+        "MfgOrderCreationDate": "/Date(1473811200000)/",
+        "MfgOrderCreationTime": "PT16H46M29S",
+        "LastChangeDateTime": "20160923111935",
+        "Material": "FG126",
+        "StorageLocation": "171A",
+        "GoodsRecipientName": "",
+        "UnloadingPointName": "",
+        "InventoryUsabilityCode": "",
+        "MaterialGoodsReceiptDuration": "0",
+        "QuantityDistributionKey": "",
+        "StockSegment": "",
+        "OrderInternalBillOfOperations": "23",
+        "ProductionPlant": "1710",
+        "Plant": "1710",
+        "MRPArea": "1710",
+        "MRPController": "001",
+        "ProductionSupervisor": "YB1",
+        "ProductionVersion": "0001",
+        "PlannedOrder": "",
+        "SalesOrder": "",
+        "SalesOrderItem": "0",
+        "BasicSchedulingType": "2",
+        "ManufacturingObject": "OR000001000021",
+        "ProductConfiguration": "0",
+        "OrderSequenceNumber": "0",
+        "BusinessArea": "",
+        "CompanyCode": "1710",
+        "ProfitCenter": "YB110",
+        "ActualCostsCostingVariant": "PYG2",
+        "PlannedCostsCostingVariant": "PYG1",
+        "FunctionalArea": "YB20",
+        "MfgOrderPlannedStartDate": "/Date(1473897600000)/",
+        "MfgOrderPlannedStartTime": "PT00H00M00S",
+        "MfgOrderPlannedEndDate": "/Date(1474243200000)/",
+        "MfgOrderPlannedEndTime": "PT00H00M00S",
+        "MfgOrderScheduledStartDate": "/Date(1473897600000)/",
+        "MfgOrderScheduledStartTime": "PT14H52M30S",
+        "MfgOrderScheduledEndDate": "/Date(1473984000000)/",
+        "MfgOrderScheduledEndTime": "PT16H00M00S",
+        "MfgOrderActualReleaseDate": "/Date(1473811200000)/",
+        "ProductionUnit": "PC",
+        "ProductionUnitISOCode": "PCE",
+        "ProductionUnitSAPCode": "ST",
+        "TotalQuantity": "100",
+        "MfgOrderPlannedScrapQty": "0",
+        "MfgOrderConfirmedYieldQty": "0",
+        "CustomerName": "",
+        "WBSElementExternalID": "",
+        "to_ProdnOrdHeaderSerialNumber": {
+          "__deferred": {
+            "uri": "https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_PRODUCTION_ORDER_2_SRV/A_ProductionOrder_2('1000021')/to_ProdnOrdHeaderSerialNumber"
+          }
+        },
+        "to_ProductionOrderComponent": {
+          "__deferred": {
+            "uri": "https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_PRODUCTION_ORDER_2_SRV/A_ProductionOrder_2('1000021')/to_ProductionOrderComponent"
+          }
+        },
+        "to_ProductionOrderComponentExt": {
+          "__deferred": {
+            "uri": "https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_PRODUCTION_ORDER_2_SRV/A_ProductionOrder_2('1000021')/to_ProductionOrderComponentExt"
+          }
+        },
+        "to_ProductionOrderComponentExt4": {
+          "__deferred": {
+            "uri": "https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_PRODUCTION_ORDER_2_SRV/A_ProductionOrder_2('1000021')/to_ProductionOrderComponentExt4"
+          }
+        },
+        "to_ProductionOrderItem": {
+          "__deferred": {
+            "uri": "https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_PRODUCTION_ORDER_2_SRV/A_ProductionOrder_2('1000021')/to_ProductionOrderItem"
+          }
+        },
+        "to_ProductionOrderOperation": {
+          "__deferred": {
+            "uri": "https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_PRODUCTION_ORDER_2_SRV/A_ProductionOrder_2('1000021')/to_ProductionOrderOperation"
+          }
+        },
+        "to_ProductionOrderStatus": {
+          "__deferred": {
+            "uri": "https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_PRODUCTION_ORDER_2_SRV/A_ProductionOrder_2('1000021')/to_ProductionOrderStatus"
+          }
+        },
+        "to_ProductionRsceTools": {
+          "__deferred": {
+            "uri": "https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_PRODUCTION_ORDER_2_SRV/A_ProductionOrder_2('1000021')/to_ProductionRsceTools"
+          }
+        }
+      },
+      {
+        "__metadata": {
+          "id": "https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_PRODUCTION_ORDER_2_SRV/A_ProductionOrder_2('1000023')",
+          "uri": "https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_PRODUCTION_ORDER_2_SRV/A_ProductionOrder_2('1000023')",
+          "type": "API_PRODUCTION_ORDER_2_SRV.A_ProductionOrder_2Type",
+          "etag": "W/\"'20160923111855'\""
+        },
+        "ManufacturingOrder": "1000023",
+        "ManufacturingOrderCategory": "10",
+        "ManufacturingOrderType": "YBM1",
+        "OrderLongText": "",
+        "ManufacturingOrderImportance": "",
+        "OrderIsCreated": "",
+        "OrderIsReleased": "",
+        "OrderIsPrinted": "",
+        "OrderIsConfirmed": "X",
+        "OrderIsPartiallyConfirmed": "",
+        "OrderIsDelivered": "",
+        "OrderIsDeleted": "",
+        "OrderIsPreCosted": "X",
+        "SettlementRuleIsCreated": "X",
+        "OrderIsPartiallyReleased": "",
+        "OrderIsLocked": "",
+        "OrderIsTechnicallyCompleted": "X",
+        "OrderIsClosed": "",
+        "OrderIsPartiallyDelivered": "",
+        "OrderIsMarkedForDeletion": "",
+        "SettlementRuleIsCrtedManually": "",
+        "OrderIsScheduled": "",
+        "OrderHasGeneratedOperations": "",
+        "OrderIsToBeHandledInBatches": "X",
+        "MaterialAvailyIsNotChecked": "",
+        "MfgOrderCreationDate": "/Date(1473897600000)/",
+        "MfgOrderCreationTime": "PT09H38M20S",
+        "LastChangeDateTime": "20160923111855",
+        "Material": "FG126",
+        "StorageLocation": "171A",
+        "GoodsRecipientName": "",
+        "UnloadingPointName": "",
+        "InventoryUsabilityCode": "",
+        "MaterialGoodsReceiptDuration": "0",
+        "QuantityDistributionKey": "",
+        "StockSegment": "",
+        "OrderInternalBillOfOperations": "25",
+        "ProductionPlant": "1710",
+        "Plant": "1710",
+        "MRPArea": "1710",
+        "MRPController": "001",
+        "ProductionSupervisor": "YB1",
+        "ProductionVersion": "0001",
+        "PlannedOrder": "1",
+        "SalesOrder": "",
+        "SalesOrderItem": "0",
+        "BasicSchedulingType": "2",
+        "ManufacturingObject": "OR000001000023",
+        "ProductConfiguration": "0",
+        "OrderSequenceNumber": "0",
+        "BusinessArea": "",
+        "CompanyCode": "1710",
+        "ProfitCenter": "YB110",
+        "ActualCostsCostingVariant": "PYG2",
+        "PlannedCostsCostingVariant": "PYG1",
+        "FunctionalArea": "YB20",
+        "MfgOrderPlannedStartDate": "/Date(1473897600000)/",
+        "MfgOrderPlannedStartTime": "PT00H00M00S",
+        "MfgOrderPlannedEndDate": "/Date(1473984000000)/",
+        "MfgOrderPlannedEndTime": "PT00H00M00S",
+        "MfgOrderScheduledStartDate": "/Date(1473897600000)/",
+        "MfgOrderScheduledStartTime": "PT11H37M42S",
+        "MfgOrderScheduledEndDate": "/Date(1473897600000)/",
+        "MfgOrderScheduledEndTime": "PT11H58M02S",
+        "MfgOrderActualReleaseDate": "/Date(1473897600000)/",
+        "ProductionUnit": "PC",
+        "ProductionUnitISOCode": "PCE",
+        "ProductionUnitSAPCode": "ST",
+        "TotalQuantity": "100",
+        "MfgOrderPlannedScrapQty": "0",
+        "MfgOrderConfirmedYieldQty": "100",
+        "CustomerName": "",
+        "WBSElementExternalID": "",
+        "to_ProdnOrdHeaderSerialNumber": {
+          "__deferred": {
+            "uri": "https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_PRODUCTION_ORDER_2_SRV/A_ProductionOrder_2('1000023')/to_ProdnOrdHeaderSerialNumber"
+          }
+        },
+        "to_ProductionOrderComponent": {
+          "__deferred": {
+            "uri": "https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_PRODUCTION_ORDER_2_SRV/A_ProductionOrder_2('1000023')/to_ProductionOrderComponent"
+          }
+        },
+        "to_ProductionOrderComponentExt": {
+          "__deferred": {
+            "uri": "https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_PRODUCTION_ORDER_2_SRV/A_ProductionOrder_2('1000023')/to_ProductionOrderComponentExt"
+          }
+        },
+        "to_ProductionOrderComponentExt4": {
+          "__deferred": {
+            "uri": "https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_PRODUCTION_ORDER_2_SRV/A_ProductionOrder_2('1000023')/to_ProductionOrderComponentExt4"
+          }
+        },
+        "to_ProductionOrderItem": {
+          "__deferred": {
+            "uri": "https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_PRODUCTION_ORDER_2_SRV/A_ProductionOrder_2('1000023')/to_ProductionOrderItem"
+          }
+        },
+        "to_ProductionOrderOperation": {
+          "__deferred": {
+            "uri": "https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_PRODUCTION_ORDER_2_SRV/A_ProductionOrder_2('1000023')/to_ProductionOrderOperation"
+          }
+        },
+        "to_ProductionOrderStatus": {
+          "__deferred": {
+            "uri": "https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_PRODUCTION_ORDER_2_SRV/A_ProductionOrder_2('1000023')/to_ProductionOrderStatus"
+          }
+        },
+        "to_ProductionRsceTools": {
+          "__deferred": {
+            "uri": "https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_PRODUCTION_ORDER_2_SRV/A_ProductionOrder_2('1000023')/to_ProductionRsceTools"
+          }
+        }
+      },
+      {
+        "__metadata": {
+          "id": "https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_PRODUCTION_ORDER_2_SRV/A_ProductionOrder_2('1000041')",
+          "uri": "https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_PRODUCTION_ORDER_2_SRV/A_ProductionOrder_2('1000041')",
+          "type": "API_PRODUCTION_ORDER_2_SRV.A_ProductionOrder_2Type",
+          "etag": "W/\"'20170824063501'\""
+        },
+        "ManufacturingOrder": "1000041",
+        "ManufacturingOrderCategory": "10",
+        "ManufacturingOrderType": "YBM1",
+        "OrderLongText": "",
+        "ManufacturingOrderImportance": "",
+        "OrderIsCreated": "",
+        "OrderIsReleased": "",
+        "OrderIsPrinted": "",
+        "OrderIsConfirmed": "",
+        "OrderIsPartiallyConfirmed": "X",
+        "OrderIsDelivered": "",
+        "OrderIsDeleted": "",
+        "OrderIsPreCosted": "X",
+        "SettlementRuleIsCreated": "X",
+        "OrderIsPartiallyReleased": "",
+        "OrderIsLocked": "",
+        "OrderIsTechnicallyCompleted": "X",
+        "OrderIsClosed": "",
+        "OrderIsPartiallyDelivered": "",
+        "OrderIsMarkedForDeletion": "",
+        "SettlementRuleIsCrtedManually": "",
+        "OrderIsScheduled": "",
+        "OrderHasGeneratedOperations": "",
+        "OrderIsToBeHandledInBatches": "X",
+        "MaterialAvailyIsNotChecked": "",
+        "MfgOrderCreationDate": "/Date(1474588800000)/",
+        "MfgOrderCreationTime": "PT11H49M15S",
+        "LastChangeDateTime": "20170824063501",
+        "Material": "FG126",
+        "StorageLocation": "171A",
+        "GoodsRecipientName": "",
+        "UnloadingPointName": "",
+        "InventoryUsabilityCode": "",
+        "MaterialGoodsReceiptDuration": "0",
+        "QuantityDistributionKey": "",
+        "StockSegment": "",
+        "OrderInternalBillOfOperations": "62",
+        "ProductionPlant": "1710",
+        "Plant": "1710",
+        "MRPArea": "1710",
+        "MRPController": "001",
+        "ProductionSupervisor": "YB1",
+        "ProductionVersion": "0001",
+        "PlannedOrder": "20",
+        "SalesOrder": "",
+        "SalesOrderItem": "0",
+        "BasicSchedulingType": "2",
+        "ManufacturingObject": "OR000001000041",
+        "ProductConfiguration": "0",
+        "OrderSequenceNumber": "0",
+        "BusinessArea": "",
+        "CompanyCode": "1710",
+        "ProfitCenter": "YB110",
+        "ActualCostsCostingVariant": "PYG2",
+        "PlannedCostsCostingVariant": "PYG1",
+        "FunctionalArea": "YB20",
+        "MfgOrderPlannedStartDate": "/Date(1474588800000)/",
+        "MfgOrderPlannedStartTime": "PT00H00M00S",
+        "MfgOrderPlannedEndDate": "/Date(1474848000000)/",
+        "MfgOrderPlannedEndTime": "PT00H00M00S",
+        "MfgOrderScheduledStartDate": "/Date(1474588800000)/",
+        "MfgOrderScheduledStartTime": "PT14H41M15S",
+        "MfgOrderScheduledEndDate": "/Date(1474588800000)/",
+        "MfgOrderScheduledEndTime": "PT16H00M00S",
+        "MfgOrderActualReleaseDate": "/Date(1474588800000)/",
+        "ProductionUnit": "PC",
+        "ProductionUnitISOCode": "PCE",
+        "ProductionUnitSAPCode": "ST",
+        "TotalQuantity": "100",
+        "MfgOrderPlannedScrapQty": "0",
+        "MfgOrderConfirmedYieldQty": "0",
+        "CustomerName": "",
+        "WBSElementExternalID": "",
+        "to_ProdnOrdHeaderSerialNumber": {
+          "__deferred": {
+            "uri": "https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_PRODUCTION_ORDER_2_SRV/A_ProductionOrder_2('1000041')/to_ProdnOrdHeaderSerialNumber"
+          }
+        },
+        "to_ProductionOrderComponent": {
+          "__deferred": {
+            "uri": "https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_PRODUCTION_ORDER_2_SRV/A_ProductionOrder_2('1000041')/to_ProductionOrderComponent"
+          }
+        },
+        "to_ProductionOrderComponentExt": {
+          "__deferred": {
+            "uri": "https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_PRODUCTION_ORDER_2_SRV/A_ProductionOrder_2('1000041')/to_ProductionOrderComponentExt"
+          }
+        },
+        "to_ProductionOrderComponentExt4": {
+          "__deferred": {
+            "uri": "https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_PRODUCTION_ORDER_2_SRV/A_ProductionOrder_2('1000041')/to_ProductionOrderComponentExt4"
+          }
+        },
+        "to_ProductionOrderItem": {
+          "__deferred": {
+            "uri": "https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_PRODUCTION_ORDER_2_SRV/A_ProductionOrder_2('1000041')/to_ProductionOrderItem"
+          }
+        },
+        "to_ProductionOrderOperation": {
+          "__deferred": {
+            "uri": "https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_PRODUCTION_ORDER_2_SRV/A_ProductionOrder_2('1000041')/to_ProductionOrderOperation"
+          }
+        },
+        "to_ProductionOrderStatus": {
+          "__deferred": {
+            "uri": "https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_PRODUCTION_ORDER_2_SRV/A_ProductionOrder_2('1000041')/to_ProductionOrderStatus"
+          }
+        },
+        "to_ProductionRsceTools": {
+          "__deferred": {
+            "uri": "https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_PRODUCTION_ORDER_2_SRV/A_ProductionOrder_2('1000041')/to_ProductionRsceTools"
+          }
+        }
+      },
+      {
+        "__metadata": {
+          "id": "https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_PRODUCTION_ORDER_2_SRV/A_ProductionOrder_2('1000060')",
+          "uri": "https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_PRODUCTION_ORDER_2_SRV/A_ProductionOrder_2('1000060')",
+          "type": "API_PRODUCTION_ORDER_2_SRV.A_ProductionOrder_2Type",
+          "etag": "W/\"'20170119162555'\""
+        },
+        "ManufacturingOrder": "1000060",
+        "ManufacturingOrderCategory": "10",
+        "ManufacturingOrderType": "YBM1",
+        "OrderLongText": "",
+        "ManufacturingOrderImportance": "",
+        "OrderIsCreated": "",
+        "OrderIsReleased": "",
+        "OrderIsPrinted": "",
+        "OrderIsConfirmed": "",
+        "OrderIsPartiallyConfirmed": "",
+        "OrderIsDelivered": "",
+        "OrderIsDeleted": "",
+        "OrderIsPreCosted": "X",
+        "SettlementRuleIsCreated": "X",
+        "OrderIsPartiallyReleased": "",
+        "OrderIsLocked": "",
+        "OrderIsTechnicallyCompleted": "X",
+        "OrderIsClosed": "",
+        "OrderIsPartiallyDelivered": "",
+        "OrderIsMarkedForDeletion": "",
+        "SettlementRuleIsCrtedManually": "",
+        "OrderIsScheduled": "",
+        "OrderHasGeneratedOperations": "",
+        "OrderIsToBeHandledInBatches": "X",
+        "MaterialAvailyIsNotChecked": "",
+        "MfgOrderCreationDate": "/Date(1474934400000)/",
+        "MfgOrderCreationTime": "PT14H20M05S",
+        "LastChangeDateTime": "20170119162555",
+        "Material": "FG126",
+        "StorageLocation": "171A",
+        "GoodsRecipientName": "",
+        "UnloadingPointName": "",
+        "InventoryUsabilityCode": "",
+        "MaterialGoodsReceiptDuration": "0",
+        "QuantityDistributionKey": "",
+        "StockSegment": "",
+        "OrderInternalBillOfOperations": "82",
+        "ProductionPlant": "1710",
+        "Plant": "1710",
+        "MRPArea": "1710",
+        "MRPController": "001",
+        "ProductionSupervisor": "YB1",
+        "ProductionVersion": "0001",
+        "PlannedOrder": "",
+        "SalesOrder": "",
+        "SalesOrderItem": "0",
+        "BasicSchedulingType": "2",
+        "ManufacturingObject": "OR000001000060",
+        "ProductConfiguration": "0",
+        "OrderSequenceNumber": "0",
+        "BusinessArea": "",
+        "CompanyCode": "1710",
+        "ProfitCenter": "YB110",
+        "ActualCostsCostingVariant": "PYG2",
+        "PlannedCostsCostingVariant": "PYG1",
+        "FunctionalArea": "YB20",
+        "MfgOrderPlannedStartDate": "/Date(1475452800000)/",
+        "MfgOrderPlannedStartTime": "PT00H00M00S",
+        "MfgOrderPlannedEndDate": "/Date(1475539200000)/",
+        "MfgOrderPlannedEndTime": "PT00H00M00S",
+        "MfgOrderScheduledStartDate": "/Date(1475452800000)/",
+        "MfgOrderScheduledStartTime": "PT14H41M15S",
+        "MfgOrderScheduledEndDate": "/Date(1475452800000)/",
+        "MfgOrderScheduledEndTime": "PT16H00M00S",
+        "MfgOrderActualReleaseDate": null,
+        "ProductionUnit": "PC",
+        "ProductionUnitISOCode": "PCE",
+        "ProductionUnitSAPCode": "ST",
+        "TotalQuantity": "100",
+        "MfgOrderPlannedScrapQty": "0",
+        "MfgOrderConfirmedYieldQty": "0",
+        "CustomerName": "",
+        "WBSElementExternalID": "",
+        "to_ProdnOrdHeaderSerialNumber": {
+          "__deferred": {
+            "uri": "https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_PRODUCTION_ORDER_2_SRV/A_ProductionOrder_2('1000060')/to_ProdnOrdHeaderSerialNumber"
+          }
+        },
+        "to_ProductionOrderComponent": {
+          "__deferred": {
+            "uri": "https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_PRODUCTION_ORDER_2_SRV/A_ProductionOrder_2('1000060')/to_ProductionOrderComponent"
+          }
+        },
+        "to_ProductionOrderComponentExt": {
+          "__deferred": {
+            "uri": "https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_PRODUCTION_ORDER_2_SRV/A_ProductionOrder_2('1000060')/to_ProductionOrderComponentExt"
+          }
+        },
+        "to_ProductionOrderComponentExt4": {
+          "__deferred": {
+            "uri": "https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_PRODUCTION_ORDER_2_SRV/A_ProductionOrder_2('1000060')/to_ProductionOrderComponentExt4"
+          }
+        },
+        "to_ProductionOrderItem": {
+          "__deferred": {
+            "uri": "https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_PRODUCTION_ORDER_2_SRV/A_ProductionOrder_2('1000060')/to_ProductionOrderItem"
+          }
+        },
+        "to_ProductionOrderOperation": {
+          "__deferred": {
+            "uri": "https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_PRODUCTION_ORDER_2_SRV/A_ProductionOrder_2('1000060')/to_ProductionOrderOperation"
+          }
+        },
+        "to_ProductionOrderStatus": {
+          "__deferred": {
+            "uri": "https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_PRODUCTION_ORDER_2_SRV/A_ProductionOrder_2('1000060')/to_ProductionOrderStatus"
+          }
+        },
+        "to_ProductionRsceTools": {
+          "__deferred": {
+            "uri": "https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_PRODUCTION_ORDER_2_SRV/A_ProductionOrder_2('1000060')/to_ProductionRsceTools"
+          }
+        }
+      },
+      {
+        "__metadata": {
+          "id": "https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_PRODUCTION_ORDER_2_SRV/A_ProductionOrder_2('1000061')",
+          "uri": "https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_PRODUCTION_ORDER_2_SRV/A_ProductionOrder_2('1000061')",
+          "type": "API_PRODUCTION_ORDER_2_SRV.A_ProductionOrder_2Type",
+          "etag": "W/\"'20170119162618'\""
+        },
+        "ManufacturingOrder": "1000061",
+        "ManufacturingOrderCategory": "10",
+        "ManufacturingOrderType": "YBM1",
+        "OrderLongText": "",
+        "ManufacturingOrderImportance": "",
+        "OrderIsCreated": "",
+        "OrderIsReleased": "",
+        "OrderIsPrinted": "",
+        "OrderIsConfirmed": "",
+        "OrderIsPartiallyConfirmed": "",
+        "OrderIsDelivered": "",
+        "OrderIsDeleted": "",
+        "OrderIsPreCosted": "X",
+        "SettlementRuleIsCreated": "X",
+        "OrderIsPartiallyReleased": "",
+        "OrderIsLocked": "",
+        "OrderIsTechnicallyCompleted": "X",
+        "OrderIsClosed": "",
+        "OrderIsPartiallyDelivered": "",
+        "OrderIsMarkedForDeletion": "",
+        "SettlementRuleIsCrtedManually": "",
+        "OrderIsScheduled": "",
+        "OrderHasGeneratedOperations": "",
+        "OrderIsToBeHandledInBatches": "X",
+        "MaterialAvailyIsNotChecked": "",
+        "MfgOrderCreationDate": "/Date(1474934400000)/",
+        "MfgOrderCreationTime": "PT14H41M45S",
+        "LastChangeDateTime": "20170119162618",
+        "Material": "FG126",
+        "StorageLocation": "171A",
+        "GoodsRecipientName": "",
+        "UnloadingPointName": "",
+        "InventoryUsabilityCode": "",
+        "MaterialGoodsReceiptDuration": "0",
+        "QuantityDistributionKey": "",
+        "StockSegment": "",
+        "OrderInternalBillOfOperations": "83",
+        "ProductionPlant": "1710",
+        "Plant": "1710",
+        "MRPArea": "1710",
+        "MRPController": "001",
+        "ProductionSupervisor": "YB1",
+        "ProductionVersion": "0001",
+        "PlannedOrder": "",
+        "SalesOrder": "",
+        "SalesOrderItem": "0",
+        "BasicSchedulingType": "2",
+        "ManufacturingObject": "OR000001000061",
+        "ProductConfiguration": "0",
+        "OrderSequenceNumber": "0",
+        "BusinessArea": "",
+        "CompanyCode": "1710",
+        "ProfitCenter": "YB110",
+        "ActualCostsCostingVariant": "PYG2",
+        "PlannedCostsCostingVariant": "PYG1",
+        "FunctionalArea": "YB20",
+        "MfgOrderPlannedStartDate": "/Date(1475193600000)/",
+        "MfgOrderPlannedStartTime": "PT00H00M00S",
+        "MfgOrderPlannedEndDate": "/Date(1475539200000)/",
+        "MfgOrderPlannedEndTime": "PT00H00M00S",
+        "MfgOrderScheduledStartDate": "/Date(1475193600000)/",
+        "MfgOrderScheduledStartTime": "PT15H03M45S",
+        "MfgOrderScheduledEndDate": "/Date(1475452800000)/",
+        "MfgOrderScheduledEndTime": "PT16H00M00S",
+        "MfgOrderActualReleaseDate": "/Date(1474934400000)/",
+        "ProductionUnit": "PC",
+        "ProductionUnitISOCode": "PCE",
+        "ProductionUnitSAPCode": "ST",
+        "TotalQuantity": "100",
+        "MfgOrderPlannedScrapQty": "0",
+        "MfgOrderConfirmedYieldQty": "0",
+        "CustomerName": "",
+        "WBSElementExternalID": "",
+        "to_ProdnOrdHeaderSerialNumber": {
+          "__deferred": {
+            "uri": "https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_PRODUCTION_ORDER_2_SRV/A_ProductionOrder_2('1000061')/to_ProdnOrdHeaderSerialNumber"
+          }
+        },
+        "to_ProductionOrderComponent": {
+          "__deferred": {
+            "uri": "https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_PRODUCTION_ORDER_2_SRV/A_ProductionOrder_2('1000061')/to_ProductionOrderComponent"
+          }
+        },
+        "to_ProductionOrderComponentExt": {
+          "__deferred": {
+            "uri": "https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_PRODUCTION_ORDER_2_SRV/A_ProductionOrder_2('1000061')/to_ProductionOrderComponentExt"
+          }
+        },
+        "to_ProductionOrderComponentExt4": {
+          "__deferred": {
+            "uri": "https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_PRODUCTION_ORDER_2_SRV/A_ProductionOrder_2('1000061')/to_ProductionOrderComponentExt4"
+          }
+        },
+        "to_ProductionOrderItem": {
+          "__deferred": {
+            "uri": "https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_PRODUCTION_ORDER_2_SRV/A_ProductionOrder_2('1000061')/to_ProductionOrderItem"
+          }
+        },
+        "to_ProductionOrderOperation": {
+          "__deferred": {
+            "uri": "https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_PRODUCTION_ORDER_2_SRV/A_ProductionOrder_2('1000061')/to_ProductionOrderOperation"
+          }
+        },
+        "to_ProductionOrderStatus": {
+          "__deferred": {
+            "uri": "https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_PRODUCTION_ORDER_2_SRV/A_ProductionOrder_2('1000061')/to_ProductionOrderStatus"
+          }
+        },
+        "to_ProductionRsceTools": {
+          "__deferred": {
+            "uri": "https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_PRODUCTION_ORDER_2_SRV/A_ProductionOrder_2('1000061')/to_ProductionRsceTools"
+          }
+        }
+      }
+    ]
+  }
+}

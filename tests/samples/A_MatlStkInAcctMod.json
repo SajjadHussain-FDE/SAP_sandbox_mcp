@@ -1,0 +1,161 @@
+{
+  "d": {
+    "results": [
+      {
+        "__metadata": {
+          "id": "https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_MATERIAL_STOCK_SRV/A_MatlStkInAcctMod(Material='TG11',Plant='1010',StorageLocation='',Batch='',Supplier='',Customer='',WBSElementInternalID='0',SDDocument='',SDDocumentItem='0',InventorySpecialStockType='',InventoryStockType='')",
+          "uri": "https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_MATERIAL_STOCK_SRV/A_MatlStkInAcctMod(Material='TG11',Plant='1010',StorageLocation='',Batch='',Supplier='',Customer='',WBSElementInternalID='0',SDDocument='',SDDocumentItem='0',InventorySpecialStockType='',InventoryStockType='')",
+          "type": "API_MATERIAL_STOCK_SRV.A_MatlStkInAcctModType"
+        },
+        "Material": "TG11",
+        "Plant": "1010",
+        "StorageLocation": "",
+        "Batch": "",
+        "Supplier": "",
+        "Customer": "",
+        "WBSElementInternalID": "0",
+        "SDDocument": "",
+        "SDDocumentItem": "0",
+        "InventorySpecialStockType": "",
+        "InventoryStockType": "",
+        "WBSElementExternalID": "",
+        "MaterialBaseUnit": "PC",
+        "MatlWrhsStkQtyInMatlBaseUnit": "0",
+        "to_MaterialSerialNumber": {
+          "__deferred": {
+            "uri": "https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_MATERIAL_STOCK_SRV/A_MatlStkInAcctMod(Material='TG11',Plant='1010',StorageLocation='',Batch='',Supplier='',Customer='',WBSElementInternalID='0',SDDocument='',SDDocumentItem='0',InventorySpecialStockType='',InventoryStockType='')/to_MaterialSerialNumber"
+          }
+        },
+        "to_MaterialStock": {
+          "__deferred": {
+            "uri": "https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_MATERIAL_STOCK_SRV/A_MatlStkInAcctMod(Material='TG11',Plant='1010',StorageLocation='',Batch='',Supplier='',Customer='',WBSElementInternalID='0',SDDocument='',SDDocumentItem='0',InventorySpecialStockType='',InventoryStockType='')/to_MaterialStock"
+          }
+        }
+      },
+      {
+        "__metadata": {
+          "id": "https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_MATERIAL_STOCK_SRV/A_MatlStkInAcctMod(Material='TG11',Plant='1010',StorageLocation='',Batch='',Supplier='',Customer='',WBSElementInternalID='0',SDDocument='',SDDocumentItem='0',InventorySpecialStockType='',InventoryStockType='10')",
+          "uri": "https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_MATERIAL_STOCK_SRV/A_MatlStkInAcctMod(Material='TG11',Plant='1010',StorageLocation='',Batch='',Supplier='',Customer='',WBSElementInternalID='0',SDDocument='',SDDocumentItem='0',InventorySpecialStockType='',InventoryStockType='10')",
+          "type": "API_MATERIAL_STOCK_SRV.A_MatlStkInAcctModType"
+        },
+        "Material": "TG11",
+        "Plant": "1010",
+        "StorageLocation": "",
+        "Batch": "",
+        "Supplier": "",
+        "Customer": "",
+        "WBSElementInternalID": "0",
+        "SDDocument": "",
+        "SDDocumentItem": "0",
+        "InventorySpecialStockType": "",
+        "InventoryStockType": "10",
+        "WBSElementExternalID": "",
+        "MaterialBaseUnit": "PC",
+        "MatlWrhsStkQtyInMatlBaseUnit": "0",
+        "to_MaterialSerialNumber": {
+          "__deferred": {
+            "uri": "https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_MATERIAL_STOCK_SRV/A_MatlStkInAcctMod(Material='TG11',Plant='1010',StorageLocation='',Batch='',Supplier='',Customer='',WBSElementInternalID='0',SDDocument='',SDDocumentItem='0',InventorySpecialStockType='',InventoryStockType='10')/to_MaterialSerialNumber"
+          }
+        },
+        "to_MaterialStock": {
+          "__deferred": {
+            "uri": "https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_MATERIAL_STOCK_SRV/A_MatlStkInAcctMod(Material='TG11',Plant='1010',StorageLocation='',Batch='',Supplier='',Customer='',WBSElementInternalID='0',SDDocument='',SDDocumentItem='0',InventorySpecialStockType='',InventoryStockType='10')/to_MaterialStock"
+          }
+        }
+      },
+      {
+        "__metadata": {
+          "id": "https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_MATERIAL_STOCK_SRV/A_MatlStkInAcctMod(Material='TG11',Plant='1010',StorageLocation='101A',Batch='',Supplier='',Customer='',WBSElementInternalID='0',SDDocument='',SDDocumentItem='0',InventorySpecialStockType='',InventoryStockType='01')",
+          "uri": "https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_MATERIAL_STOCK_SRV/A_MatlStkInAcctMod(Material='TG11',Plant='1010',StorageLocation='101A',Batch='',Supplier='',Customer='',WBSElementInternalID='0',SDDocument='',SDDocumentItem='0',InventorySpecialStockType='',InventoryStockType='01')",
+          "type": "API_MATERIAL_STOCK_SRV.A_MatlStkInAcctModType"
+        },
+        "Material": "TG11",
+        "Plant": "1010",
+        "StorageLocation": "101A",
+        "Batch": "",
+        "Supplier": "",
+        "Customer": "",
+        "WBSElementInternalID": "0",
+        "SDDocument": "",
+        "SDDocumentItem": "0",
+        "InventorySpecialStockType": "",
+        "InventoryStockType": "01",
+        "WBSElementExternalID": "",
+        "MaterialBaseUnit": "PC",
+        "MatlWrhsStkQtyInMatlBaseUnit": "1102",
+        "to_MaterialSerialNumber": {
+          "__deferred": {
+            "uri": "https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_MATERIAL_STOCK_SRV/A_MatlStkInAcctMod(Material='TG11',Plant='1010',StorageLocation='101A',Batch='',Supplier='',Customer='',WBSElementInternalID='0',SDDocument='',SDDocumentItem='0',InventorySpecialStockType='',InventoryStockType='01')/to_MaterialSerialNumber"
+          }
+        },
+        "to_MaterialStock": {
+          "__deferred": {
+            "uri": "https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_MATERIAL_STOCK_SRV/A_MatlStkInAcctMod(Material='TG11',Plant='1010',StorageLocation='101A',Batch='',Supplier='',Customer='',WBSElementInternalID='0',SDDocument='',SDDocumentItem='0',InventorySpecialStockType='',InventoryStockType='01')/to_MaterialStock"
+          }
+        }
+      },
+      {
+        "__metadata": {
+          "id": "https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_MATERIAL_STOCK_SRV/A_MatlStkInAcctMod(Material='TG11',Plant='1010',StorageLocation='101A',Batch='',Supplier='',Customer='',WBSElementInternalID='0',SDDocument='',SDDocumentItem='0',InventorySpecialStockType='',InventoryStockType='07')",
+          "uri": "https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_MATERIAL_STOCK_SRV/A_MatlStkInAcctMod(Material='TG11',Plant='1010',StorageLocation='101A',Batch='',Supplier='',Customer='',WBSElementInternalID='0',SDDocument='',SDDocumentItem='0',InventorySpecialStockType='',InventoryStockType='07')",
+          "type": "API_MATERIAL_STOCK_SRV.A_MatlStkInAcctModType"
+        },
+        "Material": "TG11",
+        "Plant": "1010",
+        "StorageLocation": "101A",
+        "Batch": "",
+        "Supplier": "",
+        "Customer": "",
+        "WBSElementInternalID": "0",
+        "SDDocument": "",
+        "SDDocumentItem": "0",
+        "InventorySpecialStockType": "",
+        "InventoryStockType": "07",
+        "WBSElementExternalID": "",
+        "MaterialBaseUnit": "PC",
+        "MatlWrhsStkQtyInMatlBaseUnit": "2",
+        "to_MaterialSerialNumber": {
+          "__deferred": {
+            "uri": "https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_MATERIAL_STOCK_SRV/A_MatlStkInAcctMod(Material='TG11',Plant='1010',StorageLocation='101A',Batch='',Supplier='',Customer='',WBSElementInternalID='0',SDDocument='',SDDocumentItem='0',InventorySpecialStockType='',InventoryStockType='07')/to_MaterialSerialNumber"
+          }
+        },
+        "to_MaterialStock": {
+          "__deferred": {
+            "uri": "https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_MATERIAL_STOCK_SRV/A_MatlStkInAcctMod(Material='TG11',Plant='1010',StorageLocation='101A',Batch='',Supplier='',Customer='',WBSElementInternalID='0',SDDocument='',SDDocumentItem='0',InventorySpecialStockType='',InventoryStockType='07')/to_MaterialStock"
+          }
+        }
+      },
+      {
+        "__metadata": {
+          "id": "https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_MATERIAL_STOCK_SRV/A_MatlStkInAcctMod(Material='TG11',Plant='1010',StorageLocation='101R',Batch='',Supplier='',Customer='',WBSElementInternalID='0',SDDocument='',SDDocumentItem='0',InventorySpecialStockType='',InventoryStockType='01')",
+          "uri": "https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_MATERIAL_STOCK_SRV/A_MatlStkInAcctMod(Material='TG11',Plant='1010',StorageLocation='101R',Batch='',Supplier='',Customer='',WBSElementInternalID='0',SDDocument='',SDDocumentItem='0',InventorySpecialStockType='',InventoryStockType='01')",
+          "type": "API_MATERIAL_STOCK_SRV.A_MatlStkInAcctModType"
+        },
+        "Material": "TG11",
+        "Plant": "1010",
+        "StorageLocation": "101R",
+        "Batch": "",
+        "Supplier": "",
+        "Customer": "",
+        "WBSElementInternalID": "0",
+        "SDDocument": "",
+        "SDDocumentItem": "0",
+        "InventorySpecialStockType": "",
+        "InventoryStockType": "01",
+        "WBSElementExternalID": "",
+        "MaterialBaseUnit": "PC",
+        "MatlWrhsStkQtyInMatlBaseUnit": "617",
+        "to_MaterialSerialNumber": {
+          "__deferred": {
+            "uri": "https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_MATERIAL_STOCK_SRV/A_MatlStkInAcctMod(Material='TG11',Plant='1010',StorageLocation='101R',Batch='',Supplier='',Customer='',WBSElementInternalID='0',SDDocument='',SDDocumentItem='0',InventorySpecialStockType='',InventoryStockType='01')/to_MaterialSerialNumber"
+          }
+        },
+        "to_MaterialStock": {
+          "__deferred": {
+            "uri": "https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_MATERIAL_STOCK_SRV/A_MatlStkInAcctMod(Material='TG11',Plant='1010',StorageLocation='101R',Batch='',Supplier='',Customer='',WBSElementInternalID='0',SDDocument='',SDDocumentItem='0',InventorySpecialStockType='',InventoryStockType='01')/to_MaterialStock"
+          }
+        }
+      }
+    ]
+  }
+}

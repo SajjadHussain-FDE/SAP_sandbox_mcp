@@ -1,0 +1,141 @@
+{
+  "d": {
+    "results": [
+      {
+        "__metadata": {
+          "id": "https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_INBOUND_DELIVERY_SRV;v=0002/A_InbDeliveryHeader('180000005')",
+          "uri": "https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_INBOUND_DELIVERY_SRV;v=0002/A_InbDeliveryHeader('180000005')",
+          "type": "API_INBOUND_DELIVERY_SRV.A_InbDeliveryHeaderType",
+          "etag": "W/\"'0002'\""
+        },
+        "ReceivingLocationTimeZone": "AUSVIC",
+        "ActualDeliveryRoute": "",
+        "ActualGoodsMovementDate": null,
+        "ActualGoodsMovementTime": "PT00H00M00S",
+        "BillingDocumentDate": null,
+        "BillOfLading": "",
+        "CompleteDeliveryIsDefined": false,
+        "ConfirmationTime": "PT00H00M00S",
+        "CreatedByUser": "CB9980001730",
+        "CreationDate": "/Date(1546992000000)/",
+        "CreationTime": "PT14H43M57S",
+        "CustomerGroup": "",
+        "DeliveryBlockReason": "",
+        "DeliveryDate": "/Date(1546992000000)/",
+        "DeliveryDocument": "180000005",
+        "DeliveryDocumentBySupplier": "",
+        "DeliveryDocumentType": "EL",
+        "DeliveryIsInPlant": false,
+        "DeliveryPriority": "00",
+        "DeliveryTime": "PT13H00M00S",
+        "DeliveryVersion": "0002",
+        "DepreciationPercentage": "0.00",
+        "DistrStatusByDecentralizedWrhs": "B",
+        "DocumentDate": "/Date(1546992000000)/",
+        "ExternalIdentificationType": "",
+        "ExternalTransportSystem": "",
+        "FactoryCalendarByCustomer": "",
+        "GoodsIssueOrReceiptSlipNumber": "",
+        "GoodsIssueTime": "PT00H00M00S",
+        "HandlingUnitInStock": "",
+        "HdrGeneralIncompletionStatus": "C",
+        "HdrGoodsMvtIncompletionStatus": "C",
+        "HeaderBillgIncompletionStatus": "C",
+        "HeaderBillingBlockReason": "",
+        "HeaderDelivIncompletionStatus": "C",
+        "HeaderGrossWeight": "15.000",
+        "HeaderNetWeight": "13.500",
+        "HeaderPackingIncompletionSts": "C",
+        "HeaderPickgIncompletionStatus": "C",
+        "HeaderVolume": "0.000",
+        "HeaderVolumeUnit": "",
+        "HeaderWeightUnit": "G",
+        "IncotermsClassification": "EXW",
+        "IncotermsTransferLocation": "VENDOR",
+        "IntercompanyBillingDate": null,
+        "InternalFinancialDocument": "",
+        "IsDeliveryForSingleWarehouse": "A",
+        "IsExportDelivery": "",
+        "LastChangeDate": "/Date(1546992000000)/",
+        "LastChangedByUser": "CB9980001730",
+        "LoadingDate": null,
+        "LoadingPoint": "",
+        "LoadingTime": "PT00H00M00S",
+        "MeansOfTransport": "",
+        "MeansOfTransportRefMaterial": "",
+        "MeansOfTransportType": "",
+        "OrderCombinationIsAllowed": true,
+        "OrderID": "",
+        "OverallDelivConfStatus": "",
+        "OverallDelivReltdBillgStatus": "",
+        "OverallGoodsMovementStatus": "A",
+        "OverallIntcoBillingStatus": "",
+        "OverallPackingStatus": "",
+        "OverallPickingConfStatus": "",
+        "OverallPickingStatus": "",
+        "OverallProofOfDeliveryStatus": "",
+        "OverallSDProcessStatus": "A",
+        "OverallWarehouseActivityStatus": "",
+        "OvrlItmDelivIncompletionSts": "C",
+        "OvrlItmGdsMvtIncompletionSts": "C",
+        "OvrlItmGeneralIncompletionSts": "C",
+        "OvrlItmPackingIncompletionSts": "C",
+        "OvrlItmPickingIncompletionSts": "C",
+        "PaymentGuaranteeProcedure": "",
+        "PickedItemsLocation": "",
+        "PickingDate": null,
+        "PickingTime": "PT00H00M00S",
+        "PlannedGoodsIssueDate": null,
+        "ProofOfDeliveryDate": null,
+        "ProposedDeliveryRoute": "",
+        "ReceivingPlant": "",
+        "RouteSchedule": "",
+        "SalesDistrict": "",
+        "SalesOffice": "",
+        "SalesOrganization": "",
+        "SDDocumentCategory": "7",
+        "ShipmentBlockReason": "",
+        "ShippingCondition": "01",
+        "ShippingPoint": "3010",
+        "ShippingType": "",
+        "ShipToParty": "",
+        "SoldToParty": "",
+        "SpecialProcessingCode": "",
+        "StatisticsCurrency": "",
+        "Supplier": "30300001",
+        "TotalBlockStatus": "",
+        "TotalCreditCheckStatus": "",
+        "TotalNumberOfPackage": "00000",
+        "TransactionCurrency": "",
+        "TransportationGroup": "0001",
+        "TransportationPlanningDate": null,
+        "TransportationPlanningStatus": "",
+        "TransportationPlanningTime": "PT00H00M00S",
+        "UnloadingPointName": "",
+        "Warehouse": "305",
+        "WarehouseGate": "",
+        "WarehouseStagingArea": "",
+        "to_HandlingUnitHeaderDelivery": {
+          "__deferred": {
+            "uri": "https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_INBOUND_DELIVERY_SRV;v=0002/A_InbDeliveryHeader('180000005')/to_HandlingUnitHeaderDelivery"
+          }
+        },
+        "to_DeliveryDocumentText": {
+          "__deferred": {
+            "uri": "https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_INBOUND_DELIVERY_SRV;v=0002/A_InbDeliveryHeader('180000005')/to_DeliveryDocumentText"
+          }
+        },
+        "to_DeliveryDocumentItem": {
+          "__deferred": {
+            "uri": "https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_INBOUND_DELIVERY_SRV;v=0002/A_InbDeliveryHeader('180000005')/to_DeliveryDocumentItem"
+          }
+        },
+        "to_DeliveryDocumentPartner": {
+          "__deferred": {
+            "uri": "https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_INBOUND_DELIVERY_SRV;v=0002/A_InbDeliveryHeader('180000005')/to_DeliveryDocumentPartner"
+          }
+        }
+      }
+    ]
+  }
+}

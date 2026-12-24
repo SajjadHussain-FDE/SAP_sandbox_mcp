@@ -1,0 +1,99 @@
+{
+  "d": {
+    "results": [
+      {
+        "__metadata": {
+          "id": "https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_PRODUCT_SRV/A_ProductUnitsOfMeasure(Product='TG11',AlternativeUnit='EA')",
+          "uri": "https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_PRODUCT_SRV/A_ProductUnitsOfMeasure(Product='TG11',AlternativeUnit='EA')",
+          "type": "API_PRODUCT_SRV.A_ProductUnitsOfMeasureType"
+        },
+        "Product": "TG11",
+        "AlternativeUnit": "EA",
+        "QuantityNumerator": "1",
+        "QuantityDenominator": "1",
+        "MaterialVolume": "0.000",
+        "VolumeUnit": "",
+        "GrossWeight": "0.000",
+        "WeightUnit": "G",
+        "GlobalTradeItemNumber": "",
+        "GlobalTradeItemNumberCategory": "",
+        "UnitSpecificProductLength": "0.000",
+        "UnitSpecificProductWidth": "0.000",
+        "UnitSpecificProductHeight": "0.000",
+        "ProductMeasurementUnit": "",
+        "LowerLevelPackagingUnit": "",
+        "RemainingVolumeAfterNesting": "0",
+        "MaximumStackingFactor": 0,
+        "CapacityUsage": "0.000",
+        "BaseUnit": "PC",
+        "to_InternationalArticleNumber": {
+          "__deferred": {
+            "uri": "https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_PRODUCT_SRV/A_ProductUnitsOfMeasure(Product='TG11',AlternativeUnit='EA')/to_InternationalArticleNumber"
+          }
+        }
+      },
+      {
+        "__metadata": {
+          "id": "https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_PRODUCT_SRV/A_ProductUnitsOfMeasure(Product='TG11',AlternativeUnit='PAL')",
+          "uri": "https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_PRODUCT_SRV/A_ProductUnitsOfMeasure(Product='TG11',AlternativeUnit='PAL')",
+          "type": "API_PRODUCT_SRV.A_ProductUnitsOfMeasureType"
+        },
+        "Product": "TG11",
+        "AlternativeUnit": "PAL",
+        "QuantityNumerator": "48",
+        "QuantityDenominator": "1",
+        "MaterialVolume": "0.000",
+        "VolumeUnit": "",
+        "GrossWeight": "0.000",
+        "WeightUnit": "",
+        "GlobalTradeItemNumber": "",
+        "GlobalTradeItemNumberCategory": "",
+        "UnitSpecificProductLength": "0.000",
+        "UnitSpecificProductWidth": "0.000",
+        "UnitSpecificProductHeight": "0.000",
+        "ProductMeasurementUnit": "",
+        "LowerLevelPackagingUnit": "",
+        "RemainingVolumeAfterNesting": "0",
+        "MaximumStackingFactor": 0,
+        "CapacityUsage": "0.000",
+        "BaseUnit": "PC",
+        "to_InternationalArticleNumber": {
+          "__deferred": {
+            "uri": "https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_PRODUCT_SRV/A_ProductUnitsOfMeasure(Product='TG11',AlternativeUnit='PAL')/to_InternationalArticleNumber"
+          }
+        }
+      },
+      {
+        "__metadata": {
+          "id": "https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_PRODUCT_SRV/A_ProductUnitsOfMeasure(Product='TG11',AlternativeUnit='PC')",
+          "uri": "https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_PRODUCT_SRV/A_ProductUnitsOfMeasure(Product='TG11',AlternativeUnit='PC')",
+          "type": "API_PRODUCT_SRV.A_ProductUnitsOfMeasureType"
+        },
+        "Product": "TG11",
+        "AlternativeUnit": "PC",
+        "QuantityNumerator": "1",
+        "QuantityDenominator": "1",
+        "MaterialVolume": "0.000",
+        "VolumeUnit": "",
+        "GrossWeight": "1.000",
+        "WeightUnit": "G",
+        "GlobalTradeItemNumber": "",
+        "GlobalTradeItemNumberCategory": "",
+        "UnitSpecificProductLength": "0.000",
+        "UnitSpecificProductWidth": "0.000",
+        "UnitSpecificProductHeight": "0.000",
+        "ProductMeasurementUnit": "",
+        "LowerLevelPackagingUnit": "",
+        "RemainingVolumeAfterNesting": "0",
+        "MaximumStackingFactor": 0,
+        "CapacityUsage": "0.000",
+        "BaseUnit": "PC",
+        "to_InternationalArticleNumber": {
+          "__deferred": {
+            "uri": "https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_PRODUCT_SRV/A_ProductUnitsOfMeasure(Product='TG11',AlternativeUnit='PC')/to_InternationalArticleNumber"
+          }
+        }
+      }
+    ]
+  }
+}

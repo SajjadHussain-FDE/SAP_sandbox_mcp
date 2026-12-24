@@ -1,0 +1,326 @@
+{
+  "d": {
+    "results": [
+      {
+        "__metadata": {
+          "id": "https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_PHYSICAL_INVENTORY_DOC_SRV/A_PhysInventoryDocItem(FiscalYear='2017',PhysicalInventoryDocument='100000000',PhysicalInventoryDocumentItem='1')",
+          "uri": "https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_PHYSICAL_INVENTORY_DOC_SRV/A_PhysInventoryDocItem(FiscalYear='2017',PhysicalInventoryDocument='100000000',PhysicalInventoryDocumentItem='1')",
+          "type": "API_PHYSICAL_INVENTORY_DOC_SRV.A_PhysInventoryDocItemType",
+          "etag": "W/\"datetimeoffset'2017-03-31T12%3A00%3A00.0000000Z'\""
+        },
+        "FiscalYear": "2017",
+        "PhysicalInventoryDocument": "100000000",
+        "PhysicalInventoryDocumentItem": "1",
+        "Plant": "1710",
+        "StorageLocation": "171A",
+        "Material": "TG11",
+        "Batch": "",
+        "InventorySpecialStockType": "",
+        "PhysicalInventoryStockType": "1",
+        "SalesOrder": "",
+        "SalesOrderItem": "0",
+        "Supplier": "",
+        "Customer": "",
+        "WBSElement": "",
+        "LastChangeUser": "CB9980000068",
+        "LastChangeDate": "/Date(1498521600000)/",
+        "CountedByUser": "CB9980000384",
+        "PhysicalInventoryLastCountDate": "/Date(1498176000000)/",
+        "AdjustmentPostingMadeByUser": "",
+        "PostingDate": null,
+        "PhysicalInventoryItemIsCounted": true,
+        "PhysInvtryDifferenceIsPosted": false,
+        "PhysInvtryItemIsRecounted": false,
+        "PhysInvtryItemIsDeleted": true,
+        "IsHandledInAltvUnitOfMsr": true,
+        "CycleCountType": "",
+        "IsValueOnlyMaterial": false,
+        "PhysInventoryReferenceNumber": "",
+        "MaterialDocument": "",
+        "MaterialDocumentYear": "0000",
+        "MaterialDocumentItem": "0",
+        "PhysInvtryRecountDocument": "",
+        "PhysicalInventoryItemIsZero": false,
+        "ReasonForPhysInvtryDifference": "0",
+        "MaterialBaseUnit": "PC",
+        "BookQtyBfrCountInMatlBaseUnit": "8480.999",
+        "Quantity": "10",
+        "UnitOfEntry": "PC",
+        "QuantityInUnitOfEntry": "10",
+        "Currency": "USD",
+        "DifferenceAmountInCoCodeCrcy": "0.00",
+        "EnteredSlsAmtInCoCodeCrcy": "0.00",
+        "SlsPriceAmountInCoCodeCrcy": "0.00",
+        "PhysInvtryCtAmtInCoCodeCrcy": "135.00",
+        "BookQtyAmountInCoCodeCrcy": "114493.49",
+        "LastChangeDateTime": "/Date(1490961600000+0000)/",
+        "to_PhysicalInventoryDocument": {
+          "__deferred": {
+            "uri": "https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_PHYSICAL_INVENTORY_DOC_SRV/A_PhysInventoryDocItem(FiscalYear='2017',PhysicalInventoryDocument='100000000',PhysicalInventoryDocumentItem='1')/to_PhysicalInventoryDocument"
+          }
+        },
+        "to_SerialNumbers": {
+          "__deferred": {
+            "uri": "https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_PHYSICAL_INVENTORY_DOC_SRV/A_PhysInventoryDocItem(FiscalYear='2017',PhysicalInventoryDocument='100000000',PhysicalInventoryDocumentItem='1')/to_SerialNumbers"
+          }
+        }
+      },
+      {
+        "__metadata": {
+          "id": "https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_PHYSICAL_INVENTORY_DOC_SRV/A_PhysInventoryDocItem(FiscalYear='2017',PhysicalInventoryDocument='100000010',PhysicalInventoryDocumentItem='1')",
+          "uri": "https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_PHYSICAL_INVENTORY_DOC_SRV/A_PhysInventoryDocItem(FiscalYear='2017',PhysicalInventoryDocument='100000010',PhysicalInventoryDocumentItem='1')",
+          "type": "API_PHYSICAL_INVENTORY_DOC_SRV.A_PhysInventoryDocItemType",
+          "etag": "W/\"datetimeoffset'2017-03-31T12%3A00%3A00.0000000Z'\""
+        },
+        "FiscalYear": "2017",
+        "PhysicalInventoryDocument": "100000010",
+        "PhysicalInventoryDocumentItem": "1",
+        "Plant": "1710",
+        "StorageLocation": "171A",
+        "Material": "TG11",
+        "Batch": "",
+        "InventorySpecialStockType": "",
+        "PhysicalInventoryStockType": "1",
+        "SalesOrder": "",
+        "SalesOrderItem": "0",
+        "Supplier": "",
+        "Customer": "",
+        "WBSElement": "",
+        "LastChangeUser": "",
+        "LastChangeDate": null,
+        "CountedByUser": "CB9980000068",
+        "PhysicalInventoryLastCountDate": "/Date(1498521600000)/",
+        "AdjustmentPostingMadeByUser": "",
+        "PostingDate": null,
+        "PhysicalInventoryItemIsCounted": true,
+        "PhysInvtryDifferenceIsPosted": false,
+        "PhysInvtryItemIsRecounted": true,
+        "PhysInvtryItemIsDeleted": false,
+        "IsHandledInAltvUnitOfMsr": true,
+        "CycleCountType": "",
+        "IsValueOnlyMaterial": false,
+        "PhysInventoryReferenceNumber": "",
+        "MaterialDocument": "",
+        "MaterialDocumentYear": "0000",
+        "MaterialDocumentItem": "0",
+        "PhysInvtryRecountDocument": "100000011",
+        "PhysicalInventoryItemIsZero": false,
+        "ReasonForPhysInvtryDifference": "0",
+        "MaterialBaseUnit": "PC",
+        "BookQtyBfrCountInMatlBaseUnit": "8437.999",
+        "Quantity": "8437.998",
+        "UnitOfEntry": "PC",
+        "QuantityInUnitOfEntry": "8437.998",
+        "Currency": "USD",
+        "DifferenceAmountInCoCodeCrcy": "0.01",
+        "EnteredSlsAmtInCoCodeCrcy": "0.00",
+        "SlsPriceAmountInCoCodeCrcy": "0.00",
+        "PhysInvtryCtAmtInCoCodeCrcy": "113912.98",
+        "BookQtyAmountInCoCodeCrcy": "113912.99",
+        "LastChangeDateTime": "/Date(1490961600000+0000)/",
+        "to_PhysicalInventoryDocument": {
+          "__deferred": {
+            "uri": "https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_PHYSICAL_INVENTORY_DOC_SRV/A_PhysInventoryDocItem(FiscalYear='2017',PhysicalInventoryDocument='100000010',PhysicalInventoryDocumentItem='1')/to_PhysicalInventoryDocument"
+          }
+        },
+        "to_SerialNumbers": {
+          "__deferred": {
+            "uri": "https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_PHYSICAL_INVENTORY_DOC_SRV/A_PhysInventoryDocItem(FiscalYear='2017',PhysicalInventoryDocument='100000010',PhysicalInventoryDocumentItem='1')/to_SerialNumbers"
+          }
+        }
+      },
+      {
+        "__metadata": {
+          "id": "https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_PHYSICAL_INVENTORY_DOC_SRV/A_PhysInventoryDocItem(FiscalYear='2017',PhysicalInventoryDocument='100000011',PhysicalInventoryDocumentItem='1')",
+          "uri": "https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_PHYSICAL_INVENTORY_DOC_SRV/A_PhysInventoryDocItem(FiscalYear='2017',PhysicalInventoryDocument='100000011',PhysicalInventoryDocumentItem='1')",
+          "type": "API_PHYSICAL_INVENTORY_DOC_SRV.A_PhysInventoryDocItemType",
+          "etag": "W/\"datetimeoffset'2017-03-31T12%3A00%3A00.0000000Z'\""
+        },
+        "FiscalYear": "2017",
+        "PhysicalInventoryDocument": "100000011",
+        "PhysicalInventoryDocumentItem": "1",
+        "Plant": "1710",
+        "StorageLocation": "171A",
+        "Material": "TG11",
+        "Batch": "",
+        "InventorySpecialStockType": "",
+        "PhysicalInventoryStockType": "1",
+        "SalesOrder": "",
+        "SalesOrderItem": "0",
+        "Supplier": "",
+        "Customer": "",
+        "WBSElement": "",
+        "LastChangeUser": "",
+        "LastChangeDate": null,
+        "CountedByUser": "CB9980000068",
+        "PhysicalInventoryLastCountDate": "/Date(1498521600000)/",
+        "AdjustmentPostingMadeByUser": "CB9980000068",
+        "PostingDate": "/Date(1498521600000)/",
+        "PhysicalInventoryItemIsCounted": true,
+        "PhysInvtryDifferenceIsPosted": true,
+        "PhysInvtryItemIsRecounted": false,
+        "PhysInvtryItemIsDeleted": false,
+        "IsHandledInAltvUnitOfMsr": true,
+        "CycleCountType": "",
+        "IsValueOnlyMaterial": false,
+        "PhysInventoryReferenceNumber": "",
+        "MaterialDocument": "4900023693",
+        "MaterialDocumentYear": "2017",
+        "MaterialDocumentItem": "1",
+        "PhysInvtryRecountDocument": "",
+        "PhysicalInventoryItemIsZero": false,
+        "ReasonForPhysInvtryDifference": "0",
+        "MaterialBaseUnit": "PC",
+        "BookQtyBfrCountInMatlBaseUnit": "8437.999",
+        "Quantity": "8436",
+        "UnitOfEntry": "PC",
+        "QuantityInUnitOfEntry": "8436",
+        "Currency": "USD",
+        "DifferenceAmountInCoCodeCrcy": "26.99",
+        "EnteredSlsAmtInCoCodeCrcy": "0.00",
+        "SlsPriceAmountInCoCodeCrcy": "0.00",
+        "PhysInvtryCtAmtInCoCodeCrcy": "113886.00",
+        "BookQtyAmountInCoCodeCrcy": "113912.99",
+        "LastChangeDateTime": "/Date(1490961600000+0000)/",
+        "to_PhysicalInventoryDocument": {
+          "__deferred": {
+            "uri": "https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_PHYSICAL_INVENTORY_DOC_SRV/A_PhysInventoryDocItem(FiscalYear='2017',PhysicalInventoryDocument='100000011',PhysicalInventoryDocumentItem='1')/to_PhysicalInventoryDocument"
+          }
+        },
+        "to_SerialNumbers": {
+          "__deferred": {
+            "uri": "https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_PHYSICAL_INVENTORY_DOC_SRV/A_PhysInventoryDocItem(FiscalYear='2017',PhysicalInventoryDocument='100000011',PhysicalInventoryDocumentItem='1')/to_SerialNumbers"
+          }
+        }
+      },
+      {
+        "__metadata": {
+          "id": "https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_PHYSICAL_INVENTORY_DOC_SRV/A_PhysInventoryDocItem(FiscalYear='2020',PhysicalInventoryDocument='100000052',PhysicalInventoryDocumentItem='2')",
+          "uri": "https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_PHYSICAL_INVENTORY_DOC_SRV/A_PhysInventoryDocItem(FiscalYear='2020',PhysicalInventoryDocument='100000052',PhysicalInventoryDocumentItem='2')",
+          "type": "API_PHYSICAL_INVENTORY_DOC_SRV.A_PhysInventoryDocItemType",
+          "etag": "W/\"datetimeoffset'2020-05-22T10%3A51%3A01.6892810Z'\""
+        },
+        "FiscalYear": "2020",
+        "PhysicalInventoryDocument": "100000052",
+        "PhysicalInventoryDocumentItem": "2",
+        "Plant": "1710",
+        "StorageLocation": "171A",
+        "Material": "TG11",
+        "Batch": "",
+        "InventorySpecialStockType": "",
+        "PhysicalInventoryStockType": "4",
+        "SalesOrder": "",
+        "SalesOrderItem": "0",
+        "Supplier": "",
+        "Customer": "",
+        "WBSElement": "",
+        "LastChangeUser": "",
+        "LastChangeDate": null,
+        "CountedByUser": "CB9980000251",
+        "PhysicalInventoryLastCountDate": "/Date(1589328000000)/",
+        "AdjustmentPostingMadeByUser": "CB9980000650",
+        "PostingDate": "/Date(1590105600000)/",
+        "PhysicalInventoryItemIsCounted": true,
+        "PhysInvtryDifferenceIsPosted": true,
+        "PhysInvtryItemIsRecounted": false,
+        "PhysInvtryItemIsDeleted": false,
+        "IsHandledInAltvUnitOfMsr": true,
+        "CycleCountType": "",
+        "IsValueOnlyMaterial": false,
+        "PhysInventoryReferenceNumber": "",
+        "MaterialDocument": "4900204731",
+        "MaterialDocumentYear": "2020",
+        "MaterialDocumentItem": "1",
+        "PhysInvtryRecountDocument": "",
+        "PhysicalInventoryItemIsZero": false,
+        "ReasonForPhysInvtryDifference": "0",
+        "MaterialBaseUnit": "PC",
+        "BookQtyBfrCountInMatlBaseUnit": "127",
+        "Quantity": "129",
+        "UnitOfEntry": "PC",
+        "QuantityInUnitOfEntry": "129",
+        "Currency": "USD",
+        "DifferenceAmountInCoCodeCrcy": "37.64",
+        "EnteredSlsAmtInCoCodeCrcy": "0.00",
+        "SlsPriceAmountInCoCodeCrcy": "0.00",
+        "PhysInvtryCtAmtInCoCodeCrcy": "2427.83",
+        "BookQtyAmountInCoCodeCrcy": "2390.19",
+        "LastChangeDateTime": "/Date(1590144661689+0000)/",
+        "to_PhysicalInventoryDocument": {
+          "__deferred": {
+            "uri": "https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_PHYSICAL_INVENTORY_DOC_SRV/A_PhysInventoryDocItem(FiscalYear='2020',PhysicalInventoryDocument='100000052',PhysicalInventoryDocumentItem='2')/to_PhysicalInventoryDocument"
+          }
+        },
+        "to_SerialNumbers": {
+          "__deferred": {
+            "uri": "https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_PHYSICAL_INVENTORY_DOC_SRV/A_PhysInventoryDocItem(FiscalYear='2020',PhysicalInventoryDocument='100000052',PhysicalInventoryDocumentItem='2')/to_SerialNumbers"
+          }
+        }
+      },
+      {
+        "__metadata": {
+          "id": "https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_PHYSICAL_INVENTORY_DOC_SRV/A_PhysInventoryDocItem(FiscalYear='2020',PhysicalInventoryDocument='100000062',PhysicalInventoryDocumentItem='1')",
+          "uri": "https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_PHYSICAL_INVENTORY_DOC_SRV/A_PhysInventoryDocItem(FiscalYear='2020',PhysicalInventoryDocument='100000062',PhysicalInventoryDocumentItem='1')",
+          "type": "API_PHYSICAL_INVENTORY_DOC_SRV.A_PhysInventoryDocItemType",
+          "etag": "W/\"datetimeoffset'2020-05-22T10%3A50%3A25.5519110Z'\""
+        },
+        "FiscalYear": "2020",
+        "PhysicalInventoryDocument": "100000062",
+        "PhysicalInventoryDocumentItem": "1",
+        "Plant": "1710",
+        "StorageLocation": "171A",
+        "Material": "TG11",
+        "Batch": "",
+        "InventorySpecialStockType": "",
+        "PhysicalInventoryStockType": "1",
+        "SalesOrder": "",
+        "SalesOrderItem": "0",
+        "Supplier": "",
+        "Customer": "",
+        "WBSElement": "",
+        "LastChangeUser": "",
+        "LastChangeDate": null,
+        "CountedByUser": "CB9980000650",
+        "PhysicalInventoryLastCountDate": "/Date(1590105600000)/",
+        "AdjustmentPostingMadeByUser": "CB9980000650",
+        "PostingDate": "/Date(1590105600000)/",
+        "PhysicalInventoryItemIsCounted": true,
+        "PhysInvtryDifferenceIsPosted": true,
+        "PhysInvtryItemIsRecounted": false,
+        "PhysInvtryItemIsDeleted": false,
+        "IsHandledInAltvUnitOfMsr": true,
+        "CycleCountType": "",
+        "IsValueOnlyMaterial": false,
+        "PhysInventoryReferenceNumber": "",
+        "MaterialDocument": "4900204730",
+        "MaterialDocumentYear": "2020",
+        "MaterialDocumentItem": "1",
+        "PhysInvtryRecountDocument": "",
+        "PhysicalInventoryItemIsZero": false,
+        "ReasonForPhysInvtryDifference": "3",
+        "MaterialBaseUnit": "PC",
+        "BookQtyBfrCountInMatlBaseUnit": "138139",
+        "Quantity": "138130",
+        "UnitOfEntry": "PC",
+        "QuantityInUnitOfEntry": "138130",
+        "Currency": "USD",
+        "DifferenceAmountInCoCodeCrcy": "169.38",
+        "EnteredSlsAmtInCoCodeCrcy": "0.00",
+        "SlsPriceAmountInCoCodeCrcy": "0.00",
+        "PhysInvtryCtAmtInCoCodeCrcy": "2599662.67",
+        "BookQtyAmountInCoCodeCrcy": "2599832.05",
+        "LastChangeDateTime": "/Date(1590144625551+0000)/",
+        "to_PhysicalInventoryDocument": {
+          "__deferred": {
+            "uri": "https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_PHYSICAL_INVENTORY_DOC_SRV/A_PhysInventoryDocItem(FiscalYear='2020',PhysicalInventoryDocument='100000062',PhysicalInventoryDocumentItem='1')/to_PhysicalInventoryDocument"
+          }
+        },
+        "to_SerialNumbers": {
+          "__deferred": {
+            "uri": "https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_PHYSICAL_INVENTORY_DOC_SRV/A_PhysInventoryDocItem(FiscalYear='2020',PhysicalInventoryDocument='100000062',PhysicalInventoryDocumentItem='1')/to_SerialNumbers"
+          }
+        }
+      }
+    ]
+  }
+}

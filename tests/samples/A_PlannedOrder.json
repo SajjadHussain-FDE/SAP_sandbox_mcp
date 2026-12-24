@@ -1,0 +1,158 @@
+{
+  "d": {
+    "results": [
+      {
+        "__metadata": {
+          "id": "https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_PLANNED_ORDERS/A_PlannedOrder('2682')",
+          "uri": "https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_PLANNED_ORDERS/A_PlannedOrder('2682')",
+          "type": "API_PLANNED_ORDERS.A_PlannedOrderType",
+          "etag": "W/\"datetimeoffset'2022-09-21T12%3A40%3A04Z'\""
+        },
+        "PlannedOrder": "2682",
+        "PlannedOrderType": "LA",
+        "PlannedOrderProfile": "LA",
+        "Material": "FG126",
+        "MaterialName": "FIN126,MTS-DI,PD,SerialNo",
+        "ProductionPlant": "1710",
+        "MRPPlant": "1710",
+        "MRPArea": "1710",
+        "ProductionVersion": "0001",
+        "MaterialProcurementCategory": "E",
+        "MaterialProcurementType": "E",
+        "StorageLocation": "171A",
+        "BaseUnit": "PC",
+        "TotalQuantity": "866",
+        "PlndOrderPlannedScrapQty": "0",
+        "GoodsReceiptQty": "0",
+        "IssuedQuantity": "0",
+        "PlndOrderPlannedStartDate": "/Date(1663718400000)/",
+        "PlndOrderPlannedStartTime": "PT00H00M00S",
+        "PlndOrderPlannedEndDate": "/Date(1663804800000)/",
+        "PlndOrderPlannedEndTime": "PT00H00M00S",
+        "PlannedOrderOpeningDate": "/Date(1663718400000)/",
+        "LastChangeDateTime": "/Date(1663764004000+0000)/",
+        "ProductionStartDate": null,
+        "ProductionEndDate": null,
+        "SalesOrder": "",
+        "SalesOrderItem": "0",
+        "Customer": "",
+        "WBSElementInternalID": "00000000",
+        "WBSElement": "",
+        "WBSDescription": "",
+        "AccountAssignmentCategory": "",
+        "Reservation": "79044",
+        "MRPController": "001",
+        "ProductionSupervisor": "YB1",
+        "PurchasingGroup": "",
+        "PurchasingOrganization": "",
+        "FixedSupplier": "",
+        "PurchasingDocument": "",
+        "PurchasingDocumentItem": "0",
+        "QuotaArrangement": "",
+        "QuotaArrangementItem": "0",
+        "SupplierName": "",
+        "PlannedOrderIsFirm": false,
+        "PlannedOrderIsConvertible": true,
+        "PlannedOrderBOMIsFixed": false,
+        "PlannedOrderCapacityIsDsptchd": false,
+        "CapacityRequirement": "0",
+        "CapacityRequirementOrigin": "",
+        "BillOfOperationsType": "",
+        "BillOfOperationsGroup": "",
+        "BillOfOperations": "",
+        "LastScheduledDate": null,
+        "ScheduledBasicEndDate": null,
+        "ScheduledBasicEndTime": "PT00H00M00S",
+        "ScheduledBasicStartDate": null,
+        "ScheduledBasicStartTime": "PT00H00M00S",
+        "SchedulingType": "",
+        "to_PlannedOrderCapacity": {
+          "__deferred": {
+            "uri": "https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_PLANNED_ORDERS/A_PlannedOrder('2682')/to_PlannedOrderCapacity"
+          }
+        },
+        "to_PlannedOrderComponent": {
+          "__deferred": {
+            "uri": "https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_PLANNED_ORDERS/A_PlannedOrder('2682')/to_PlannedOrderComponent"
+          }
+        }
+      },
+      {
+        "__metadata": {
+          "id": "https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_PLANNED_ORDERS/A_PlannedOrder('2683')",
+          "uri": "https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_PLANNED_ORDERS/A_PlannedOrder('2683')",
+          "type": "API_PLANNED_ORDERS.A_PlannedOrderType",
+          "etag": "W/\"datetimeoffset'2022-09-21T12%3A40%3A04Z'\""
+        },
+        "PlannedOrder": "2683",
+        "PlannedOrderType": "LA",
+        "PlannedOrderProfile": "LA",
+        "Material": "FG126",
+        "MaterialName": "FIN126,MTS-DI,PD,SerialNo",
+        "ProductionPlant": "1710",
+        "MRPPlant": "1710",
+        "MRPArea": "1710",
+        "ProductionVersion": "0001",
+        "MaterialProcurementCategory": "E",
+        "MaterialProcurementType": "E",
+        "StorageLocation": "171A",
+        "BaseUnit": "PC",
+        "TotalQuantity": "1000",
+        "PlndOrderPlannedScrapQty": "0",
+        "GoodsReceiptQty": "0",
+        "IssuedQuantity": "0",
+        "PlndOrderPlannedStartDate": "/Date(1663718400000)/",
+        "PlndOrderPlannedStartTime": "PT00H00M00S",
+        "PlndOrderPlannedEndDate": "/Date(1663804800000)/",
+        "PlndOrderPlannedEndTime": "PT00H00M00S",
+        "PlannedOrderOpeningDate": "/Date(1663718400000)/",
+        "LastChangeDateTime": "/Date(1663764004000+0000)/",
+        "ProductionStartDate": null,
+        "ProductionEndDate": null,
+        "SalesOrder": "",
+        "SalesOrderItem": "0",
+        "Customer": "",
+        "WBSElementInternalID": "00000000",
+        "WBSElement": "",
+        "WBSDescription": "",
+        "AccountAssignmentCategory": "",
+        "Reservation": "79045",
+        "MRPController": "001",
+        "ProductionSupervisor": "YB1",
+        "PurchasingGroup": "",
+        "PurchasingOrganization": "",
+        "FixedSupplier": "",
+        "PurchasingDocument": "",
+        "PurchasingDocumentItem": "0",
+        "QuotaArrangement": "",
+        "QuotaArrangementItem": "0",
+        "SupplierName": "",
+        "PlannedOrderIsFirm": false,
+        "PlannedOrderIsConvertible": true,
+        "PlannedOrderBOMIsFixed": false,
+        "PlannedOrderCapacityIsDsptchd": false,
+        "CapacityRequirement": "0",
+        "CapacityRequirementOrigin": "",
+        "BillOfOperationsType": "",
+        "BillOfOperationsGroup": "",
+        "BillOfOperations": "",
+        "LastScheduledDate": null,
+        "ScheduledBasicEndDate": null,
+        "ScheduledBasicEndTime": "PT00H00M00S",
+        "ScheduledBasicStartDate": null,
+        "ScheduledBasicStartTime": "PT00H00M00S",
+        "SchedulingType": "",
+        "to_PlannedOrderCapacity": {
+          "__deferred": {
+            "uri": "https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_PLANNED_ORDERS/A_PlannedOrder('2683')/to_PlannedOrderCapacity"
+          }
+        },
+        "to_PlannedOrderComponent": {
+          "__deferred": {
+            "uri": "https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_PLANNED_ORDERS/A_PlannedOrder('2683')/to_PlannedOrderComponent"
+          }
+        }
+      }
+    ]
+  }
+}

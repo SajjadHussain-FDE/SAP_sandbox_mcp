@@ -1,0 +1,56 @@
+{
+  "d": {
+    "results": [
+      {
+        "__metadata": {
+          "id": "https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_PRODUCT_SRV/A_ProductDescription(Product='TG11',Language='ZH')",
+          "uri": "https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_PRODUCT_SRV/A_ProductDescription(Product='TG11',Language='ZH')",
+          "type": "API_PRODUCT_SRV.A_ProductDescriptionType"
+        },
+        "Product": "TG11",
+        "Language": "ZH",
+        "ProductDescription": "\u8d38\u6613\u8d27\u7269 11\uff0cPD\uff0c\u5730\u533a\u8d38\u6613"
+      },
+      {
+        "__metadata": {
+          "id": "https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_PRODUCT_SRV/A_ProductDescription(Product='TG11',Language='TH')",
+          "uri": "https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_PRODUCT_SRV/A_ProductDescription(Product='TG11',Language='TH')",
+          "type": "API_PRODUCT_SRV.A_ProductDescriptionType"
+        },
+        "Product": "TG11",
+        "Language": "TH",
+        "ProductDescription": "\u0e2a\u0e34\u0e19\u0e04\u0e49\u0e32\u0e40\u0e1e\u0e37\u0e48\u0e2d\u0e02\u0e32\u0e22 11, PD, \u0e01\u0e32\u0e23\u0e0b\u0e37\u0e49\u0e2d\u0e02\u0e32\u0e22\u0e1b\u0e01\u0e15\u0e34"
+      },
+      {
+        "__metadata": {
+          "id": "https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_PRODUCT_SRV/A_ProductDescription(Product='TG11',Language='KO')",
+          "uri": "https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_PRODUCT_SRV/A_ProductDescription(Product='TG11',Language='KO')",
+          "type": "API_PRODUCT_SRV.A_ProductDescriptionType"
+        },
+        "Product": "TG11",
+        "Language": "KO",
+        "ProductDescription": "\uad50\uc5ed\ud488 11, PD, \uc815\uae30 \uac70\ub798"
+      },
+      {
+        "__metadata": {
+          "id": "https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_PRODUCT_SRV/A_ProductDescription(Product='TG11',Language='RO')",
+          "uri": "https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_PRODUCT_SRV/A_ProductDescription(Product='TG11',Language='RO')",
+          "type": "API_PRODUCT_SRV.A_ProductDescriptionType"
+        },
+        "Product": "TG11",
+        "Language": "RO",
+        "ProductDescription": "Produse com.11,PD,comer\u0163 normal"
+      },
+      {
+        "__metadata": {
+          "id": "https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_PRODUCT_SRV/A_ProductDescription(Product='TG11',Language='SL')",
+          "uri": "https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_PRODUCT_SRV/A_ProductDescription(Product='TG11',Language='SL')",
+          "type": "API_PRODUCT_SRV.A_ProductDescriptionType"
+        },
+        "Product": "TG11",
+        "Language": "SL",
+        "ProductDescription": "Trgovsko blago 11, PD, redno trgovanje"
+      }
+    ]
+  }
+}

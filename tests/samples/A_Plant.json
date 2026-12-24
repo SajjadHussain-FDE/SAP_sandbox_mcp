@@ -1,0 +1,17 @@
+{
+  "d": {
+    "results": [
+      {
+        "__metadata": {
+          "id": "https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_PLANT_SRV/A_Plant('1010')",
+          "uri": "https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_PLANT_SRV/A_Plant('1010')",
+          "type": "API_PLANT_SRV.A_PlantType"
+        },
+        "Plant": "1010",
+        "PlantName": "Plant 1 DE",
+        "CompanyCode": "1010",
+        "CompanyCodeName": "BestRun DE"
+      }
+    ]
+  }
+}

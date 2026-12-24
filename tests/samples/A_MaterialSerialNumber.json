@@ -1,0 +1,58 @@
+{
+  "d": {
+    "results": [
+      {
+        "__metadata": {
+          "id": "https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_MATERIAL_STOCK_SRV/A_MaterialSerialNumber(Material='D2O_XY33174197',SerialNumber='213')",
+          "uri": "https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_MATERIAL_STOCK_SRV/A_MaterialSerialNumber(Material='D2O_XY33174197',SerialNumber='213')",
+          "type": "API_MATERIAL_STOCK_SRV.A_MaterialSerialNumberType"
+        },
+        "Material": "D2O_XY33174197",
+        "SerialNumber": "213",
+        "Plant": "1710",
+        "StorageLocation": "171A",
+        "InventorySpecialStockType": "",
+        "Batch": "",
+        "InventoryStockType": "01",
+        "Equipment": "10001916",
+        "Customer": "",
+        "Supplier": "",
+        "SDDocument": "",
+        "SDDocumentItem": "0",
+        "WBSElementInternalID": "0",
+        "WBSElementExternalID": "",
+        "to_MatlStkInAcctMod": {
+          "__deferred": {
+            "uri": "https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_MATERIAL_STOCK_SRV/A_MaterialSerialNumber(Material='D2O_XY33174197',SerialNumber='213')/to_MatlStkInAcctMod"
+          }
+        }
+      },
+      {
+        "__metadata": {
+          "id": "https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_MATERIAL_STOCK_SRV/A_MaterialSerialNumber(Material='D2O_XY33174197',SerialNumber='10272021')",
+          "uri": "https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_MATERIAL_STOCK_SRV/A_MaterialSerialNumber(Material='D2O_XY33174197',SerialNumber='10272021')",
+          "type": "API_MATERIAL_STOCK_SRV.A_MaterialSerialNumberType"
+        },
+        "Material": "D2O_XY33174197",
+        "SerialNumber": "10272021",
+        "Plant": "1710",
+        "StorageLocation": "171A",
+        "InventorySpecialStockType": "",
+        "Batch": "",
+        "InventoryStockType": "01",
+        "Equipment": "10001914",
+        "Customer": "",
+        "Supplier": "",
+        "SDDocument": "",
+        "SDDocumentItem": "0",
+        "WBSElementInternalID": "0",
+        "WBSElementExternalID": "",
+        "to_MatlStkInAcctMod": {
+          "__deferred": {
+            "uri": "https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_MATERIAL_STOCK_SRV/A_MaterialSerialNumber(Material='D2O_XY33174197',SerialNumber='10272021')/to_MatlStkInAcctMod"
+          }
+        }
+      }
+    ]
+  }
+}

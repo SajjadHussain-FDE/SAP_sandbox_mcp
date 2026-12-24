@@ -1,0 +1,32 @@
+{
+  "d": {
+    "results": [
+      {
+        "__metadata": {
+          "id": "https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_MATERIAL_DOCUMENT_SRV/A_MaterialDocumentHeader(MaterialDocumentYear='2016',MaterialDocument='4900000555')",
+          "uri": "https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_MATERIAL_DOCUMENT_SRV/A_MaterialDocumentHeader(MaterialDocumentYear='2016',MaterialDocument='4900000555')",
+          "type": "API_MATERIAL_DOCUMENT_SRV.A_MaterialDocumentHeaderType"
+        },
+        "MaterialDocumentYear": "2016",
+        "MaterialDocument": "4900000555",
+        "InventoryTransactionType": "WA",
+        "DocumentDate": "/Date(1474416000000)/",
+        "PostingDate": "/Date(1474416000000)/",
+        "CreationDate": "/Date(1474416000000)/",
+        "CreationTime": "PT12H43M03S",
+        "CreatedByUser": "CB9980000098",
+        "MaterialDocumentHeaderText": "",
+        "ReferenceDocument": "",
+        "VersionForPrintingSlip": "1",
+        "ManualPrintIsTriggered": "",
+        "CtrlPostgForExtWhseMgmtSyst": "",
+        "GoodsMovementCode": "",
+        "to_MaterialDocumentItem": {
+          "__deferred": {
+            "uri": "https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_MATERIAL_DOCUMENT_SRV/A_MaterialDocumentHeader(MaterialDocumentYear='2016',MaterialDocument='4900000555')/to_MaterialDocumentItem"
+          }
+        }
+      }
+    ]
+  }
+}

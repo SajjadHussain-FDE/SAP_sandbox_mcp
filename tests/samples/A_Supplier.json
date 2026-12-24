@@ -1,0 +1,79 @@
+{
+  "d": {
+    "results": [
+      {
+        "__metadata": {
+          "id": "https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_BUSINESS_PARTNER/A_Supplier('10300001')",
+          "uri": "https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_BUSINESS_PARTNER/A_Supplier('10300001')",
+          "type": "API_BUSINESS_PARTNER.A_SupplierType"
+        },
+        "Supplier": "10300001",
+        "AlternativePayeeAccountNumber": "",
+        "AuthorizationGroup": "",
+        "BusinessPartnerPanNumber": "",
+        "CreatedByUser": "S4TESTER",
+        "CreationDate": "/Date(1466380800000)/",
+        "Customer": "",
+        "PaymentIsBlockedForSupplier": false,
+        "PostingIsBlocked": false,
+        "PurchasingIsBlocked": false,
+        "SupplierAccountGroup": "SUPL",
+        "SupplierFullName": "Company Inlandslieferant DE 1/45721 Haltern am See",
+        "SupplierName": "Inlandslieferant DE 1",
+        "VATRegistration": "DE178562898",
+        "BirthDate": null,
+        "ConcatenatedInternationalLocNo": "0000000 &00000 &0",
+        "DeletionIndicator": false,
+        "FiscalAddress": "",
+        "Industry": "",
+        "InternationalLocationNumber1": "0",
+        "InternationalLocationNumber2": "0",
+        "InternationalLocationNumber3": "0",
+        "IsNaturalPerson": "",
+        "PaymentReason": "",
+        "ResponsibleType": "",
+        "SuplrQltyInProcmtCertfnValidTo": null,
+        "SuplrQualityManagementSystem": "",
+        "SupplierCorporateGroup": "",
+        "SupplierProcurementBlock": "",
+        "TaxNumber1": "",
+        "TaxNumber2": "",
+        "TaxNumber3": "",
+        "TaxNumber4": "",
+        "TaxNumber5": "",
+        "TaxNumberResponsible": "",
+        "TaxNumberType": "",
+        "SuplrProofOfDelivRlvtCode": "",
+        "BR_TaxIsSplit": false,
+        "DataExchangeInstructionKey": "",
+        "BR_TermsOfLiabilityAreAccepted": false,
+        "BR_BPIsMicroCompany": false,
+        "BR_BPCompanySizeType": "",
+        "BR_PISAndCOFINSDeclnRegimen": "",
+        "BR_EconomicActivityNatlClfn": "",
+        "BR_BPLegalNatureType": "0",
+        "BR_TaxRegimenCode": "",
+        "BR_ICMSTaxPayerType": "",
+        "BR_IndustryMainType": "",
+        "BR_TaxDeclarationType": "",
+        "JP_SuplrAmtInCapitalAmount": "0.00",
+        "JP_SupplierCapitalAmountCrcy": "",
+        "to_SupplierCompany": {
+          "__deferred": {
+            "uri": "https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_BUSINESS_PARTNER/A_Supplier('10300001')/to_SupplierCompany"
+          }
+        },
+        "to_SupplierPurchasingOrg": {
+          "__deferred": {
+            "uri": "https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_BUSINESS_PARTNER/A_Supplier('10300001')/to_SupplierPurchasingOrg"
+          }
+        },
+        "to_SupplierText": {
+          "__deferred": {
+            "uri": "https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_BUSINESS_PARTNER/A_Supplier('10300001')/to_SupplierText"
+          }
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,114 @@
+{
+  "d": {
+    "results": [
+      {
+        "__metadata": {
+          "id": "https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_BATCH_SRV/Batch(Material='CH_C_104',BatchIdentifyingPlant='',Batch='0000000189')",
+          "uri": "https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_BATCH_SRV/Batch(Material='CH_C_104',BatchIdentifyingPlant='',Batch='0000000189')",
+          "type": "cds_api_batch_srv.BatchType",
+          "etag": "W/\"'SADL-202303141301570910930C~20230314130157.0910930'\""
+        },
+        "Material": "CH_C_104",
+        "BatchIdentifyingPlant": "",
+        "Batch": "0000000189",
+        "BatchIsMarkedForDeletion": false,
+        "MatlBatchIsInRstrcdUseStock": false,
+        "Supplier": "",
+        "BatchBySupplier": "",
+        "CountryOfOrigin": "",
+        "RegionOfOrigin": "",
+        "MatlBatchAvailabilityDate": null,
+        "ShelfLifeExpirationDate": null,
+        "ManufactureDate": null,
+        "FreeDefinedDate1": null,
+        "FreeDefinedDate2": null,
+        "FreeDefinedDate3": null,
+        "FreeDefinedDate4": null,
+        "FreeDefinedDate5": null,
+        "FreeDefinedDate6": null,
+        "CreationDateTime": "/Date(1678798917091+0000)/",
+        "LastChangeDateTime": "/Date(1678798917091+0000)/",
+        "BatchExtWhseMgmtInternalId": "c1b881eb-9605-1edd-b0cd-06dd7f8744eb",
+        "NextInspectionDate": null,
+        "LastGoodsReceiptDate": "/Date(1678752000000)/",
+        "ExportAndImportProductGroup": "",
+        "BatchCertificationDate": null,
+        "BatchVersion": "",
+        "to_BatchCharc": {
+          "__deferred": {
+            "uri": "https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_BATCH_SRV/Batch(Material='CH_C_104',BatchIdentifyingPlant='',Batch='0000000189')/to_BatchCharc"
+          }
+        },
+        "to_BatchClass": {
+          "__deferred": {
+            "uri": "https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_BATCH_SRV/Batch(Material='CH_C_104',BatchIdentifyingPlant='',Batch='0000000189')/to_BatchClass"
+          }
+        },
+        "to_BatchPlant": {
+          "__deferred": {
+            "uri": "https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_BATCH_SRV/Batch(Material='CH_C_104',BatchIdentifyingPlant='',Batch='0000000189')/to_BatchPlant"
+          }
+        },
+        "to_BatchText": {
+          "__deferred": {
+            "uri": "https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_BATCH_SRV/Batch(Material='CH_C_104',BatchIdentifyingPlant='',Batch='0000000189')/to_BatchText"
+          }
+        }
+      },
+      {
+        "__metadata": {
+          "id": "https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_BATCH_SRV/Batch(Material='CH_C_104',BatchIdentifyingPlant='',Batch='9999991')",
+          "uri": "https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_BATCH_SRV/Batch(Material='CH_C_104',BatchIdentifyingPlant='',Batch='9999991')",
+          "type": "cds_api_batch_srv.BatchType",
+          "etag": "W/\"'SADL-202211081341270814130C~20221108134127.0814130'\""
+        },
+        "Material": "CH_C_104",
+        "BatchIdentifyingPlant": "",
+        "Batch": "9999991",
+        "BatchIsMarkedForDeletion": false,
+        "MatlBatchIsInRstrcdUseStock": false,
+        "Supplier": "",
+        "BatchBySupplier": "",
+        "CountryOfOrigin": "",
+        "RegionOfOrigin": "",
+        "MatlBatchAvailabilityDate": null,
+        "ShelfLifeExpirationDate": null,
+        "ManufactureDate": null,
+        "FreeDefinedDate1": null,
+        "FreeDefinedDate2": null,
+        "FreeDefinedDate3": null,
+        "FreeDefinedDate4": null,
+        "FreeDefinedDate5": null,
+        "FreeDefinedDate6": null,
+        "CreationDateTime": "/Date(1667914887081+0000)/",
+        "LastChangeDateTime": "/Date(1667914887081+0000)/",
+        "BatchExtWhseMgmtInternalId": "95d419fe-8e78-1eed-97ed-11c28c5f130a",
+        "NextInspectionDate": null,
+        "LastGoodsReceiptDate": "/Date(1667865600000)/",
+        "ExportAndImportProductGroup": "",
+        "BatchCertificationDate": null,
+        "BatchVersion": "",
+        "to_BatchCharc": {
+          "__deferred": {
+            "uri": "https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_BATCH_SRV/Batch(Material='CH_C_104',BatchIdentifyingPlant='',Batch='9999991')/to_BatchCharc"
+          }
+        },
+        "to_BatchClass": {
+          "__deferred": {
+            "uri": "https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_BATCH_SRV/Batch(Material='CH_C_104',BatchIdentifyingPlant='',Batch='9999991')/to_BatchClass"
+          }
+        },
+        "to_BatchPlant": {
+          "__deferred": {
+            "uri": "https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_BATCH_SRV/Batch(Material='CH_C_104',BatchIdentifyingPlant='',Batch='9999991')/to_BatchPlant"
+          }
+        },
+        "to_BatchText": {
+          "__deferred": {
+            "uri": "https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_BATCH_SRV/Batch(Material='CH_C_104',BatchIdentifyingPlant='',Batch='9999991')/to_BatchText"
+          }
+        }
+      }
+    ]
+  }
+}

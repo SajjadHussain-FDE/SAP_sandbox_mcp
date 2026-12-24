@@ -1,0 +1,121 @@
+{
+  "d": {
+    "results": [
+      {
+        "__metadata": {
+          "id": "https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_PRODUCT_SRV/A_ProductPlant(Product='TG11',Plant='1010')",
+          "uri": "https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_PRODUCT_SRV/A_ProductPlant(Product='TG11',Plant='1010')",
+          "type": "API_PRODUCT_SRV.A_ProductPlantType"
+        },
+        "Product": "TG11",
+        "Plant": "1010",
+        "PurchasingGroup": "002",
+        "CountryOfOrigin": "",
+        "RegionOfOrigin": "",
+        "ProductionInvtryManagedLoc": "",
+        "ProfileCode": "",
+        "ProfileValidityStartDate": null,
+        "AvailabilityCheckType": "Y2",
+        "FiscalYearVariant": "",
+        "PeriodType": "M",
+        "ProfitCenter": "YB700",
+        "Commodity": "",
+        "GoodsReceiptDuration": "0",
+        "MaintenanceStatusName": "LEVDBQ",
+        "IsMarkedForDeletion": false,
+        "MRPType": "PD",
+        "MRPResponsible": "001",
+        "ABCIndicator": "",
+        "MinimumLotSizeQuantity": "0",
+        "MaximumLotSizeQuantity": "0",
+        "FixedLotSizeQuantity": "0",
+        "ConsumptionTaxCtrlCode": "",
+        "IsCoProduct": false,
+        "ProductIsConfigurable": "",
+        "StockDeterminationGroup": "",
+        "StockInTransferQuantity": "0",
+        "StockInTransitQuantity": "0",
+        "HasPostToInspectionStock": false,
+        "IsBatchManagementRequired": false,
+        "SerialNumberProfile": "",
+        "IsNegativeStockAllowed": false,
+        "GoodsReceiptBlockedStockQty": "0",
+        "HasConsignmentCtrl": "",
+        "FiscalYearCurrentPeriod": "2023",
+        "FiscalMonthCurrentPeriod": "8",
+        "ProcurementType": "F",
+        "IsInternalBatchManaged": false,
+        "ProductCFOPCategory": "",
+        "ProductIsExciseTaxRelevant": false,
+        "BaseUnit": "PC",
+        "ConfigurableProduct": "",
+        "GoodsIssueUnit": "",
+        "MaterialFreightGroup": "",
+        "OriginalBatchReferenceMaterial": "",
+        "OriglBatchManagementIsRequired": "",
+        "ProductIsCriticalPrt": false,
+        "ProductLogisticsHandlingGroup": "",
+        "to_PlantMRPArea": {
+          "__deferred": {
+            "uri": "https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_PRODUCT_SRV/A_ProductPlant(Product='TG11',Plant='1010')/to_PlantMRPArea"
+          }
+        },
+        "to_PlantQualityMgmt": {
+          "__deferred": {
+            "uri": "https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_PRODUCT_SRV/A_ProductPlant(Product='TG11',Plant='1010')/to_PlantQualityMgmt"
+          }
+        },
+        "to_PlantSales": {
+          "__deferred": {
+            "uri": "https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_PRODUCT_SRV/A_ProductPlant(Product='TG11',Plant='1010')/to_PlantSales"
+          }
+        },
+        "to_PlantStorage": {
+          "__deferred": {
+            "uri": "https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_PRODUCT_SRV/A_ProductPlant(Product='TG11',Plant='1010')/to_PlantStorage"
+          }
+        },
+        "to_PlantText": {
+          "__deferred": {
+            "uri": "https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_PRODUCT_SRV/A_ProductPlant(Product='TG11',Plant='1010')/to_PlantText"
+          }
+        },
+        "to_ProdPlantInternationalTrade": {
+          "__deferred": {
+            "uri": "https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_PRODUCT_SRV/A_ProductPlant(Product='TG11',Plant='1010')/to_ProdPlantInternationalTrade"
+          }
+        },
+        "to_ProductPlantCosting": {
+          "__deferred": {
+            "uri": "https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_PRODUCT_SRV/A_ProductPlant(Product='TG11',Plant='1010')/to_ProductPlantCosting"
+          }
+        },
+        "to_ProductPlantForecast": {
+          "__deferred": {
+            "uri": "https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_PRODUCT_SRV/A_ProductPlant(Product='TG11',Plant='1010')/to_ProductPlantForecast"
+          }
+        },
+        "to_ProductPlantProcurement": {
+          "__deferred": {
+            "uri": "https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_PRODUCT_SRV/A_ProductPlant(Product='TG11',Plant='1010')/to_ProductPlantProcurement"
+          }
+        },
+        "to_ProductSupplyPlanning": {
+          "__deferred": {
+            "uri": "https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_PRODUCT_SRV/A_ProductPlant(Product='TG11',Plant='1010')/to_ProductSupplyPlanning"
+          }
+        },
+        "to_ProductWorkScheduling": {
+          "__deferred": {
+            "uri": "https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_PRODUCT_SRV/A_ProductPlant(Product='TG11',Plant='1010')/to_ProductWorkScheduling"
+          }
+        },
+        "to_StorageLocation": {
+          "__deferred": {
+            "uri": "https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_PRODUCT_SRV/A_ProductPlant(Product='TG11',Plant='1010')/to_StorageLocation"
+          }
+        }
+      }
+    ]
+  }
+}

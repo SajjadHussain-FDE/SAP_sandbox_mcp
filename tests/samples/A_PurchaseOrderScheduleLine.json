@@ -1,0 +1,84 @@
+{
+  "d": {
+    "results": [
+      {
+        "__metadata": {
+          "id": "https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_PURCHASEORDER_PROCESS_SRV/A_PurchaseOrderScheduleLine(PurchasingDocument='4500015258',PurchasingDocumentItem='10',ScheduleLine='1')",
+          "uri": "https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_PURCHASEORDER_PROCESS_SRV/A_PurchaseOrderScheduleLine(PurchasingDocument='4500015258',PurchasingDocumentItem='10',ScheduleLine='1')",
+          "type": "API_PURCHASEORDER_PROCESS_SRV.A_PurchaseOrderScheduleLineType"
+        },
+        "PurchasingDocument": "4500015258",
+        "PurchasingDocumentItem": "10",
+        "ScheduleLine": "1",
+        "DelivDateCategory": "1",
+        "ScheduleLineDeliveryDate": "/Date(1547078400000)/",
+        "PurchaseOrderQuantityUnit": "PC",
+        "ScheduleLineOrderQuantity": "5",
+        "ScheduleLineDeliveryTime": "PT00H00M00S",
+        "SchedLineStscDeliveryDate": "/Date(1547078400000)/",
+        "PurchaseRequisition": "",
+        "PurchaseRequisitionItem": "0",
+        "ScheduleLineCommittedQuantity": "0",
+        "PerformancePeriodStartDate": null,
+        "PerformancePeriodEndDate": null,
+        "to_SubcontractingComponent": {
+          "__deferred": {
+            "uri": "https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_PURCHASEORDER_PROCESS_SRV/A_PurchaseOrderScheduleLine(PurchasingDocument='4500015258',PurchasingDocumentItem='10',ScheduleLine='1')/to_SubcontractingComponent"
+          }
+        }
+      },
+      {
+        "__metadata": {
+          "id": "https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_PURCHASEORDER_PROCESS_SRV/A_PurchaseOrderScheduleLine(PurchasingDocument='4500015258',PurchasingDocumentItem='20',ScheduleLine='1')",
+          "uri": "https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_PURCHASEORDER_PROCESS_SRV/A_PurchaseOrderScheduleLine(PurchasingDocument='4500015258',PurchasingDocumentItem='20',ScheduleLine='1')",
+          "type": "API_PURCHASEORDER_PROCESS_SRV.A_PurchaseOrderScheduleLineType"
+        },
+        "PurchasingDocument": "4500015258",
+        "PurchasingDocumentItem": "20",
+        "ScheduleLine": "1",
+        "DelivDateCategory": "1",
+        "ScheduleLineDeliveryDate": "/Date(1547078400000)/",
+        "PurchaseOrderQuantityUnit": "PC",
+        "ScheduleLineOrderQuantity": "5",
+        "ScheduleLineDeliveryTime": "PT00H00M00S",
+        "SchedLineStscDeliveryDate": "/Date(1547078400000)/",
+        "PurchaseRequisition": "",
+        "PurchaseRequisitionItem": "0",
+        "ScheduleLineCommittedQuantity": "0",
+        "PerformancePeriodStartDate": null,
+        "PerformancePeriodEndDate": null,
+        "to_SubcontractingComponent": {
+          "__deferred": {
+            "uri": "https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_PURCHASEORDER_PROCESS_SRV/A_PurchaseOrderScheduleLine(PurchasingDocument='4500015258',PurchasingDocumentItem='20',ScheduleLine='1')/to_SubcontractingComponent"
+          }
+        }
+      },
+      {
+        "__metadata": {
+          "id": "https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_PURCHASEORDER_PROCESS_SRV/A_PurchaseOrderScheduleLine(PurchasingDocument='4500015258',PurchasingDocumentItem='30',ScheduleLine='1')",
+          "uri": "https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_PURCHASEORDER_PROCESS_SRV/A_PurchaseOrderScheduleLine(PurchasingDocument='4500015258',PurchasingDocumentItem='30',ScheduleLine='1')",
+          "type": "API_PURCHASEORDER_PROCESS_SRV.A_PurchaseOrderScheduleLineType"
+        },
+        "PurchasingDocument": "4500015258",
+        "PurchasingDocumentItem": "30",
+        "ScheduleLine": "1",
+        "DelivDateCategory": "1",
+        "ScheduleLineDeliveryDate": "/Date(1547078400000)/",
+        "PurchaseOrderQuantityUnit": "PC",
+        "ScheduleLineOrderQuantity": "5",
+        "ScheduleLineDeliveryTime": "PT00H00M00S",
+        "SchedLineStscDeliveryDate": "/Date(1547078400000)/",
+        "PurchaseRequisition": "",
+        "PurchaseRequisitionItem": "0",
+        "ScheduleLineCommittedQuantity": "0",
+        "PerformancePeriodStartDate": null,
+        "PerformancePeriodEndDate": null,
+        "to_SubcontractingComponent": {
+          "__deferred": {
+            "uri": "https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_PURCHASEORDER_PROCESS_SRV/A_PurchaseOrderScheduleLine(PurchasingDocument='4500015258',PurchasingDocumentItem='30',ScheduleLine='1')/to_SubcontractingComponent"
+          }
+        }
+      }
+    ]
+  }
+}

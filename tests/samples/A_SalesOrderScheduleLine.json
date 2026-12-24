@@ -1,0 +1,48 @@
+{
+  "d": {
+    "results": [
+      {
+        "__metadata": {
+          "id": "https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_SALES_ORDER_SRV/A_SalesOrderScheduleLine(SalesOrder='1',SalesOrderItem='10',ScheduleLine='1')",
+          "uri": "https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_SALES_ORDER_SRV/A_SalesOrderScheduleLine(SalesOrder='1',SalesOrderItem='10',ScheduleLine='1')",
+          "type": "API_SALES_ORDER_SRV.A_SalesOrderScheduleLineType"
+        },
+        "SalesOrder": "1",
+        "SalesOrderItem": "10",
+        "ScheduleLine": "1",
+        "RequestedDeliveryDate": "/Date(1471392000000)/",
+        "ConfirmedDeliveryDate": null,
+        "OrderQuantityUnit": "PC",
+        "OrderQuantitySAPUnit": "ST",
+        "OrderQuantityISOUnit": "PCE",
+        "ScheduleLineOrderQuantity": "3",
+        "ConfdOrderQtyByMatlAvailCheck": "0",
+        "DeliveredQtyInOrderQtyUnit": "0",
+        "OpenConfdDelivQtyInOrdQtyUnit": "0",
+        "CorrectedQtyInOrderQtyUnit": "3",
+        "DelivBlockReasonForSchedLine": ""
+      },
+      {
+        "__metadata": {
+          "id": "https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_SALES_ORDER_SRV/A_SalesOrderScheduleLine(SalesOrder='1',SalesOrderItem='10',ScheduleLine='2')",
+          "uri": "https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_SALES_ORDER_SRV/A_SalesOrderScheduleLine(SalesOrder='1',SalesOrderItem='10',ScheduleLine='2')",
+          "type": "API_SALES_ORDER_SRV.A_SalesOrderScheduleLineType"
+        },
+        "SalesOrder": "1",
+        "SalesOrderItem": "10",
+        "ScheduleLine": "2",
+        "RequestedDeliveryDate": null,
+        "ConfirmedDeliveryDate": "/Date(1471564800000)/",
+        "OrderQuantityUnit": "PC",
+        "OrderQuantitySAPUnit": "ST",
+        "OrderQuantityISOUnit": "PCE",
+        "ScheduleLineOrderQuantity": "0",
+        "ConfdOrderQtyByMatlAvailCheck": "3",
+        "DeliveredQtyInOrderQtyUnit": "3",
+        "OpenConfdDelivQtyInOrdQtyUnit": "0",
+        "CorrectedQtyInOrderQtyUnit": "0",
+        "DelivBlockReasonForSchedLine": ""
+      }
+    ]
+  }
+}

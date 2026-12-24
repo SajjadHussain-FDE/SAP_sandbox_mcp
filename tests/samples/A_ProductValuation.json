@@ -1,0 +1,62 @@
+{
+  "d": {
+    "results": [
+      {
+        "__metadata": {
+          "id": "https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_PRODUCT_SRV/A_ProductValuation(Product='TG11',ValuationArea='1010',ValuationType='')",
+          "uri": "https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_PRODUCT_SRV/A_ProductValuation(Product='TG11',ValuationArea='1010',ValuationType='')",
+          "type": "API_PRODUCT_SRV.A_ProductValuationType"
+        },
+        "Product": "TG11",
+        "ValuationArea": "1010",
+        "ValuationType": "",
+        "ValuationClass": "3100",
+        "PriceDeterminationControl": "2",
+        "StandardPrice": "13.50",
+        "PriceUnitQty": "1",
+        "InventoryValuationProcedure": "V",
+        "IsMarkedForDeletion": false,
+        "MovingAveragePrice": "13.42",
+        "ValuationCategory": "",
+        "ProductUsageType": "",
+        "ProductOriginType": "",
+        "IsProducedInhouse": false,
+        "ProdCostEstNumber": "100000002",
+        "ProjectStockValuationClass": "",
+        "ValuationClassSalesOrderStock": "",
+        "PlannedPrice1InCoCodeCrcy": "0.00",
+        "PlannedPrice2InCoCodeCrcy": "0.00",
+        "PlannedPrice3InCoCodeCrcy": "0.00",
+        "FuturePlndPrice1ValdtyDate": null,
+        "FuturePlndPrice2ValdtyDate": null,
+        "FuturePlndPrice3ValdtyDate": null,
+        "TaxBasedPricesPriceUnitQty": "0",
+        "PriceLastChangeDate": null,
+        "PlannedPrice": "0.00",
+        "PrevInvtryPriceInCoCodeCrcy": "0.00",
+        "Currency": "EUR",
+        "BaseUnit": "PC",
+        "to_MLAccount": {
+          "__deferred": {
+            "uri": "https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_PRODUCT_SRV/A_ProductValuation(Product='TG11',ValuationArea='1010',ValuationType='')/to_MLAccount"
+          }
+        },
+        "to_MLPrices": {
+          "__deferred": {
+            "uri": "https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_PRODUCT_SRV/A_ProductValuation(Product='TG11',ValuationArea='1010',ValuationType='')/to_MLPrices"
+          }
+        },
+        "to_ValuationAccount": {
+          "__deferred": {
+            "uri": "https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_PRODUCT_SRV/A_ProductValuation(Product='TG11',ValuationArea='1010',ValuationType='')/to_ValuationAccount"
+          }
+        },
+        "to_ValuationCosting": {
+          "__deferred": {
+            "uri": "https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_PRODUCT_SRV/A_ProductValuation(Product='TG11',ValuationArea='1010',ValuationType='')/to_ValuationCosting"
+          }
+        }
+      }
+    ]
+  }
+}
