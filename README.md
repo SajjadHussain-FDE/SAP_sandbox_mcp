@@ -262,6 +262,22 @@ documentation.
 
 You should see the client call `get_stock`.
 
+## Sample business questions
+
+Once your client is connected, try these. Each needs the model to choose tools,
+and some need it to combine two.
+
+| # | Role | Question | Expected tools |
+|---|---|---|---|
+| 1 | Supply planner | Which materials in plant 1010 have the largest shortages? For the worst one, what supply is expected and when? | `list_shortages`, `get_supply_demand` |
+| 2 | Sales desk | A customer wants 500 pieces of TG11 from plant 1010. Can we promise that? If not, what is coming in? | `check_availability`, `get_supply_demand` |
+| 3 | Buyer | Which purchase orders for TG11 in plant 1010 are still open? Has anything arrived against the newest one? | `list_purchase_orders`, `get_purchase_order` |
+| 4 | Account manager | For customer USCU_L08, show the open sales orders and the latest invoices. | `list_sales_orders`, `list_billing_documents` |
+| 5 | Warehouse lead | What were the latest goods movements for TG11 in plant 1010, and how much is in stock now? | `get_material_movements`, `get_stock` |
+
+The sandbox is shared demo data, so answers change over time and some dates look
+unusual. A small model may call only one of the two tools; ask a follow-up if so.
+
 ## Hosting for other people
 
 By default the server is reachable only from your own computer. To share the demo:
