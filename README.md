@@ -12,7 +12,6 @@ AI client 22 **read-only** tools over SAP OData APIs.
 
 **Contents:** [Architecture](#architecture) · [Stack](#stack) ·
 [Tools](#tools) · [Deploy](#deploy-for-your-application) ·
-[Try it locally](#try-it-locally-optional) ·
 [Business questions](#sample-business-questions) ·
 [Sample tests](#sample-tests-on-a-local-llm) · [Limits](#limits)
 
@@ -166,8 +165,13 @@ MCP_PUBLIC_URL=https://mcp.example.com/mcp
 MCP_ALLOWED_HOSTS=mcp.example.com
 ```
 
-Replace `mcp.example.com` with your own hostname. To revoke a token, remove its
-entry and restart.
+Replace `mcp.example.com` with your own hostname.
+
+- `MCP_TOKENS` is `name:token,name:token`. Names and tokens must be unique, and
+  each token needs at least 16 characters. To revoke one, remove its entry and
+  restart.
+- Optional: `SAP_LANGUAGE` (default `EN`) sets the language of material
+  descriptions.
 
 ### 4. Run the container
 
@@ -228,145 +232,6 @@ product's server-side settings, never in browser code.
 
 Then ask: *How much TG11 do we have on hand in plant 1010?* The product should
 call `get_stock`.
-
-## Try it locally (optional)
-
-To run it on your own computer, for example with a local LLM. The commands are
-for Windows PowerShell, from the project folder.
-
-### Step 1: Install the prerequisites
-
-- Python 3.11 or newer, **or** Docker
-- An MCP client that supports Streamable HTTP with custom headers
-- A free SAP account for the sandbox API key
-
-### Step 2: Get your SAP sandbox API key
-
-1. Sign in at [api.sap.com](https://api.sap.com).
-2. Open any S/4HANA Cloud API page.
-3. Choose **Show API Key** and copy it.
-
-### Step 3: Create your settings file
-
-```powershell
-Copy-Item .env.example .env
-```
-
-### Step 4: Generate a token for each client
-
-```powershell
-python -c "import secrets; print(secrets.token_urlsafe(32))"
-```
-
-No Python on the machine (Docker only)? Use:
-
-```powershell
-docker run --rm python:3.13-slim python -c "import secrets; print(secrets.token_urlsafe(32))"
-```
-
-### Step 5: Fill in `.env`
-
-```ini
-SAP_BASE_URL=https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap
-SAP_AUTH_MODE=apikey
-SAP_API_KEY=<your SAP API key>
-MCP_TOKENS=alice:<token from step 4>,bob:<another token>
-```
-
-- `MCP_TOKENS` is `name:token,name:token`. Names and tokens must be unique, and
-  each token needs at least 16 characters.
-- Do not put quotes around values. Docker reads them literally.
-- Never commit `.env`. It is already in `.gitignore`.
-
-Optional settings:
-
-| Setting | Default | Purpose |
-|---|---|---|
-| `MCP_HOST` | `127.0.0.1` | interface to listen on |
-| `MCP_PORT` | `8000` | port |
-| `MCP_PUBLIC_URL` | `http://127.0.0.1:<port>/mcp` | address clients use |
-| `MCP_ALLOWED_HOSTS` | `127.0.0.1:<port>,localhost:<port>` | accepted `Host` headers |
-| `SAP_LANGUAGE` | `EN` | language of material descriptions |
-
-### Step 6: Start the server
-
-**Option A: Python**
-
-```powershell
-python -m venv .venv
-.venv\Scripts\python.exe -m pip install -r requirements.txt
-.venv\Scripts\python.exe -m sap_inventory.server
-```
-
-On Linux or macOS use `.venv/bin/python` instead.
-
-**Option B: Docker**
-
-```powershell
-docker build -t sap-inventory-mcp .
-docker run --rm --env-file .env -p 127.0.0.1:8000:8000 sap-inventory-mcp
-```
-
-Do not set `MCP_HOST` in `.env` for Docker; the image sets it. If you change
-`MCP_PORT`, change both port numbers in `-p` to match.
-
-### Step 7: Check that it is running
-
-In a second terminal:
-
-```powershell
-curl.exe -i -X POST http://127.0.0.1:8000/mcp
-```
-
-`401 Unauthorized` is the correct answer: the server is up and refuses requests
-without a token.
-
-### Connect a local client
-
-Every client needs the same two things:
-
-- **URL:** `http://127.0.0.1:8000/mcp`
-- **Header:** `Authorization: Bearer <your token>` (the token only, not the name)
-
-#### LM Studio (local LLM)
-
-1. Load a model that supports tool calling, with a context length of at least
-   16,000 (32,000 is better). The tool definitions alone take about 4,700 tokens.
-2. Open **Program** tab > **Install** > **Edit mcp.json**.
-3. Add the server and save:
-
-   ```json
-   {
-     "mcpServers": {
-       "sap-inventory": {
-         "url": "http://127.0.0.1:8000/mcp",
-         "headers": { "Authorization": "Bearer <your token>" }
-       }
-     }
-   }
-   ```
-
-4. Enable `sap-inventory` for your chat.
-
-#### Claude Code
-
-```powershell
-claude mcp add --transport http sap-inventory http://127.0.0.1:8000/mcp --header "Authorization: Bearer <your token>"
-```
-
-Then type `/mcp` inside Claude Code to check the connection.
-
-#### Other clients
-
-Choose "Streamable HTTP" or "remote HTTP" server and enter the URL and header
-above. The configuration keys differ between clients, so check your client's
-documentation.
-
-#### Ask your first question
-
-> How much TG11 do we have on hand in plant 1010?
-
-You should see the client call `get_stock`.
 
 ## Sample business questions
 
@@ -449,6 +314,7 @@ For another OpenAI-compatible endpoint set `EVAL_BASE_URL`, `EVAL_MODEL` and
 ## Tests
 
 ```powershell
+python -m venv .venv
 .venv\Scripts\python.exe -m pip install -r requirements-dev.txt
 .venv\Scripts\python.exe -m pytest
 ```
